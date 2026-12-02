@@ -83,7 +83,9 @@ def main(slug):
     if "—" in txt or "–" in txt: errs.append("Gedankenstrich gefunden")
     if re.search(r"[\U0001F300-\U0001FAFF☀-➿]", txt): errs.append("Emoji gefunden")
     if re.search(r"\*\*|`", txt): errs.append("Markdown-Zeichen gefunden")
-    sus = sorted({w for w in re.findall(r"\b\w+\b", txt) if re.search(r"(?<![aeiouAEIOU])(ae|oe|ue)", w) and not w.lower().startswith(OK_PREFIX)})
+    # Linkadressen sind kein Fliesstext: Dateinamen wie "gegenstaende" oder "anfaenger" duerfen keine Ersatzschreibung melden.
+    prosa = re.sub(r'(?:href|src)\s*=\s*"[^"]*"|https?://\S+|\b[\w-]+\.html\b', " ", txt)
+    sus = sorted({w for w in re.findall(r"\b\w+\b", prosa) if re.search(r"(?<![aeiouAEIOU])(ae|oe|ue)", w) and not w.lower().startswith(OK_PREFIX)})
     if sus: errs.append("Ersatzschreibung? " + ", ".join(sus[:8]))
 
     # Affiliate-Beitraege (Feld "affiliate" vorhanden): Links nur aus der zentralen Linkliste der Knowledge Base,
