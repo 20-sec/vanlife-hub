@@ -13,7 +13,7 @@
   "lead_teaser": "Wenn du wissen willst, welcher LTE und 5G Router im Wohnmobil wirklich Empfang bringt, bekommst du hier die Antwort aus dem Feldtest von camperhelp: Fritzbox 6850 5G, Fritzbox 6860 5G, Netgear Nighthawk M3 und Teltonika RUTX50 im Kastenwagen und im GFK-Wohnmobil, rund 1,5 km vom Funkmast entfernt. Dazu Stromversorgung per USB-C und Power over Ethernet, Antennenanschlüsse, Stärken, Schwächen und die zwei Testsieger der beiden Camper.",
   "datum": "2026-10-13",
   "datum_text": "Oktober 2026",
-  "geaendert": "2026-10-13",
+  "geaendert": "2026-12-02",
   "thumb": "img/thumb-lte-5g-router-wohnmobil-vergleich-fritzbox-netgear-teltonika-camperhelp.svg",
   "video": {
     "id": "k0UC5Vw3Ibs",
@@ -80,7 +80,7 @@
     {
       "id": "stromversorgung",
       "h2": "Stromversorgung im Wohnmobil: 12 Volt, USB-C und Power over Ethernet",
-      "html": "<p>Bei der Stromversorgung gehen die vier Router laut Video unterschiedliche Wege:</p>\n<ul>\n<li><strong>Fritzbox 6850 5G:</strong> ein spezielles Kabel mit Rundstecker bringt die 12 Volt in die Fritzbox, am anderen Ende sitzt ein normaler USB-C-Stecker.</li>\n<li><strong>Fritzbox 6860 5G:</strong> Power over Ethernet. Die Tester nutzen einen passiven Gigabit-PoE-Adapter für rund 13 € und ein Netzwerkkabel, das theoretisch bis zu 100 Meter lang sein darf. Kabellängen im Wohnmobil sind damit kein Thema.</li>\n<li><strong>Netgear Nighthawk M3:</strong> USB-C-auf-USB-C-Kabel, Ladestecker dran, fertig.</li>\n<li><strong>Teltonika RUTX50:</strong> ebenfalls Power over Ethernet, mit demselben passiven PoE-Adapter und Ladestecker wie die 6860.</li>\n</ul>\n<div class=\"praxis\">\n<h4>Powerbank-Betrieb</h4>\n<p>Alle vier Router lassen sich laut den Testern auch an einer Powerbank betreiben. Die passenden Lösungen haben sie im Blog auf camper.help dokumentiert, in der Videobeschreibung ist eine Anker Prime Powerbank mit 27.650 mAh und 250 Watt verlinkt. Im Test hängt der RUTX50 zeitweise an einer Powerbank.</p>\n</div>"
+      "html": "<p>Bei der Stromversorgung gehen die vier Router laut Video unterschiedliche Wege:</p>\n<ul>\n<li><strong>Fritzbox 6850 5G:</strong> ein spezielles Kabel mit Rundstecker bringt die 12 Volt in die Fritzbox, am anderen Ende sitzt ein normaler USB-C-Stecker.</li>\n<li><strong>Fritzbox 6860 5G:</strong> Power over Ethernet. Die Tester nutzen einen passiven Gigabit-PoE-Adapter für rund 13 € und ein Netzwerkkabel, das theoretisch bis zu 100 Meter lang sein darf. Kabellängen im Wohnmobil sind damit kein Thema.</li>\n<li><strong>Netgear Nighthawk M3:</strong> USB-C-auf-USB-C-Kabel, Ladestecker dran, fertig.</li>\n<li><strong>Teltonika RUTX50:</strong> ebenfalls Power over Ethernet, mit demselben passiven PoE-Adapter und Ladestecker wie die 6860.</li>\n</ul>\n<div class=\"praxis\">\n<h4>Powerbank-Betrieb</h4>\n<p>Alle vier Router lassen sich laut den Testern auch an einer Powerbank betreiben. Die passenden Lösungen haben sie im Blog auf camper.help dokumentiert, in der Videobeschreibung ist eine Anker Prime Powerbank mit 27.650 mAh und 250 Watt verlinkt. Im Test hängt der RUTX50 zeitweise an einer Powerbank. Wer den Router dauerhaft am Bordnetz betreibt, kann seinen Verbrauch beim <a href=\"magazin-solar-solaranlage-wohnmobil-watt-berechnung.html\">Berechnen von Solarmodul und Batteriekapazität</a> mit einplanen.</p>\n</div>"
     },
     {
       "id": "antennen",

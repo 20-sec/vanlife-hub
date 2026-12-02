@@ -13,7 +13,7 @@
   "lead_teaser": "Wenn du eine Standheizung in deinen Camper nachrüsten willst und wissen möchtest, wie der Einbau konkret abläuft: Dieser Beitrag fasst das Video von Travanture zusammen. Eine LF Bros 2-kW-Diesel-Standheizung mit externem Tank wird Schritt für Schritt eingebaut, vom Platz unter dem Fahrzeug über Abgas- und Ansaugrohr, 12-V-Anschluss mit 20-A-Sicherung und Dieseltank bis zum ersten Start bei minus 2 Grad. Dazu der Vergleich von fixer und mobiler Heizung.",
   "datum": "2026-10-12",
   "datum_text": "Oktober 2026",
-  "geaendert": "2026-10-12",
+  "geaendert": "2026-12-02",
   "thumb": "img/thumb-lf-bros-standheizung-einbau-travanture.svg",
   "video": {
     "id": "XMqRbS4Wknw",
@@ -100,7 +100,7 @@
     {
       "id": "erster-start",
       "h2": "Erster Start: Thermostat, Fernbedienung, Praxis",
-      "html": "<p>Zum Starten wird die Taste am Display gedrückt und kurz gehalten. Beim ersten Start muss die Pumpe zunächst vorpumpen, damit der Diesel bis zur Heizung kommt. Das Display zeigt den Hochlauf Schritt für Schritt an, bis 99 Prozent erreicht sind und die Heizung läuft.</p>\n<div class=\"praxis\">\n<h4>So nutzt der Tester die Heizung</h4>\n<p>Auf dem Display lässt sich die Leistung ablesen und per Tastendruck das Thermostat einstellen. Der Tester stellt bei Kälte meist 23 Grad ein. Mit der Fernbedienung schaltet er die Heizung ab, wenn es zu warm wird, ohne zum Display zu gehen. Die Heizung bläst laut Video kräftig, und wenn sie nach oben zum Bett gerichtet wird, kommt die warme Luft direkt dort an.</p>\n</div>\n<p>Beim ersten Test hat es draußen minus 2 Grad. Der Tester ist mit dem Ergebnis sichtlich zufrieden und wärmt sich die Füße an der Heizung.</p>"
+      "html": "<p>Zum Starten wird die Taste am Display gedrückt und kurz gehalten. Beim ersten Start muss die Pumpe zunächst vorpumpen, damit der Diesel bis zur Heizung kommt. Das Display zeigt den Hochlauf Schritt für Schritt an, bis 99 Prozent erreicht sind und die Heizung läuft. Zur Ausstattung für den Heizbetrieb gehört auch die Frage, <a href=\"magazin-sicherheit-co-melder-position-camp-your-life.html\">wo der CO-Melder im Camper sitzt</a>.</p>\n<div class=\"praxis\">\n<h4>So nutzt der Tester die Heizung</h4>\n<p>Auf dem Display lässt sich die Leistung ablesen und per Tastendruck das Thermostat einstellen. Der Tester stellt bei Kälte meist 23 Grad ein. Mit der Fernbedienung schaltet er die Heizung ab, wenn es zu warm wird, ohne zum Display zu gehen. Die Heizung bläst laut Video kräftig, und wenn sie nach oben zum Bett gerichtet wird, kommt die warme Luft direkt dort an.</p>\n</div>\n<p>Beim ersten Test hat es draußen minus 2 Grad. Der Tester ist mit dem Ergebnis sichtlich zufrieden und wärmt sich die Füße an der Heizung.</p>"
     },
     {
       "id": "fazit-video",
