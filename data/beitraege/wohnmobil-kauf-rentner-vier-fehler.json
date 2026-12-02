@@ -13,7 +13,7 @@
   "lead_teaser": "Du überlegst, ein Wohnmobil zu kaufen, und fragst dich, ob du den Schritt gut vorbereitest? Technik Franz nennt im Video vier Fehler, die nach seiner Darstellung im Rentenalter besonders teuer werden. Es geht um das Fahrgestell, die laufenden Kosten, den Gebrauchtmarkt und die Probezeit. Dabei erzählt er die Geschichte eines Paares, das ein Wohnmobil kauft und es nach kurzer Zeit wieder verkauft.",
   "datum": "2026-10-11",
   "datum_text": "Oktober 2026",
-  "geaendert": "2026-10-11",
+  "geaendert": "2026-12-02",
   "thumb": "img/thumb-wohnmobil-kauf-rentner-vier-fehler.svg",
   "video": {
     "id": "MbgUE0mNXt0",
@@ -50,7 +50,7 @@
     {
       "id": "markt",
       "h2": "Gebrauchtes Wohnmobil kaufen: Marktpreise vor dem Kauf prüfen",
-      "html": "<h3>Fehler 3: Im falschen Marktfenster kaufen</h3>\n<p>Laut dem Sprecher haben die Pandemiejahre den Gebrauchtmarkt verzerrt. Händler verlangten Preise über der unverbindlichen Preisempfehlung, und Käufer zahlten Höchstpreise aus Angst, dass es noch teurer werde. Er sieht den Markt heute im Korrekturmodus, der vor allem geduldige und disziplinierte Käufer begünstigt.</p>\n<p>Sein Rat: Das genaue Wunschfahrzeug auswählen und 60 Tage lang beobachten, was auf Plattformen wie mobile.de oder AutoScout24 tatsächlich bezahlt wird, nicht was Händler verlangen. Laut Sprecher kann bewusste Recherche statt eines Impulskaufs auf einer Messe beim Kaufpreis Geld sparen.</p>"
+      "html": "<h3>Fehler 3: Im falschen Marktfenster kaufen</h3>\n<p>Laut dem Sprecher haben die Pandemiejahre den Gebrauchtmarkt verzerrt. Händler verlangten Preise über der unverbindlichen Preisempfehlung, und Käufer zahlten Höchstpreise aus Angst, dass es noch teurer werde. Er sieht den Markt heute im Korrekturmodus, der vor allem geduldige und disziplinierte Käufer begünstigt. Kommt ein Angebot in die engere Wahl, zeigt der ADAC, <a href=\"magazin-stauraum-gebrauchter-campervan-kauf-adac-checkliste.html\">was du am gebrauchten Camper selbst prüfen kannst</a>.</p>\n<p>Sein Rat: Das genaue Wunschfahrzeug auswählen und 60 Tage lang beobachten, was auf Plattformen wie mobile.de oder AutoScout24 tatsächlich bezahlt wird, nicht was Händler verlangen. Laut Sprecher kann bewusste Recherche statt eines Impulskaufs auf einer Messe beim Kaufpreis Geld sparen.</p>"
     },
     {
       "id": "probezeit",

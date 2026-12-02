@@ -13,7 +13,7 @@
   "lead_teaser": "Ein Campervan verspricht Freiheit, aber ein gebrauchter kann teuer werden. Im Video zeigen ADAC und PiNCAMP, worauf du beim Kauf achten musst: Fahrzeugpapiere, Motorraum, Reifen, Bremsen, Rost, Dach, Umbauten und Probefahrt. Dieser Beitrag fasst die Prüfpunkte zusammen, mit den Zahlen aus dem Video und dem Hinweis, was du dir vom Verkäufer zeigen lassen solltest.",
   "datum": "2026-10-11",
   "datum_text": "Oktober 2026",
-  "geaendert": "2026-10-11",
+  "geaendert": "2026-12-02",
   "thumb": "img/thumb-gebrauchter-campervan-kauf-adac-checkliste.svg",
   "video": {
     "id": "VhoLl2XZz04",
@@ -82,7 +82,7 @@
     {
       "id": "umbauten-selbstausbau",
       "h2": "Umbauten und Selbstausbau: Belege verlangen",
-      "html": "<p>An kaum einem Fahrzeug wird so viel gebastelt wie an Campervans. Das Video rät, alle An- und Umbauten zu prüfen, die nicht original sind, denn bezahlt wird auch für das, was funktionieren muss.</p>\n<p>Bei Selbstausbauten soll der Verkäufer erklären, warum und wie etwas gebaut wurde. Ideal ist ein Ordner mit allen Rechnungen für die verbauten Teile.</p>\n<div class=\"praxis\">\n<h4>Tipp aus dem Video</h4>\n<p>Frag nach den Bedienungsanleitungen der einzelnen Bauteile. Ohne sie ist schwer nachzuvollziehen, was wie funktioniert.</p>\n</div>"
+      "html": "<p>An kaum einem Fahrzeug wird so viel gebastelt wie an Campervans. Wie ein solcher Möbelumbau unter der Verkleidung aussehen kann, zeigt ein <a href=\"magazin-stauraum-hochschrank-aluprofil-queenply-t61.html\">Kleiderschrank aus Aluprofil und Queenply</a>. Das Video rät, alle An- und Umbauten zu prüfen, die nicht original sind, denn bezahlt wird auch für das, was funktionieren muss.</p>\n<p>Bei Selbstausbauten soll der Verkäufer erklären, warum und wie etwas gebaut wurde. Ideal ist ein Ordner mit allen Rechnungen für die verbauten Teile.</p>\n<div class=\"praxis\">\n<h4>Tipp aus dem Video</h4>\n<p>Frag nach den Bedienungsanleitungen der einzelnen Bauteile. Ohne sie ist schwer nachzuvollziehen, was wie funktioniert.</p>\n</div>"
     },
     {
       "id": "innenausstattung",
@@ -97,7 +97,7 @@
     {
       "id": "fazit-video",
       "h2": "Fazit aus dem Video",
-      "html": "<div class=\"fazit\">\n<h2 style=\"font-size:22px;\">Einschätzung aus dem Video</h2>\n<p>Der Check ist auch für Laien machbar, wenn man alles anfasst und ausprobiert. Wer ganz sicher gehen will, kann laut Video einen Gutachter des Caravaning Gutachter Fachverbands buchen, der das Fahrzeug auf Herz und Nieren prüft.</p>\n<p style=\"margin-bottom:0;\">Für den Kauf von Privat empfiehlt der ADAC seinen Musterkaufvertrag. Nach dem Kauf rät das Video, zuerst einen kurzen Trip über ein langes Wochenende zu machen und nicht gleich in die Bretagne zu fahren.</p>\n</div>"
+      "html": "<div class=\"fazit\">\n<h2 style=\"font-size:22px;\">Einschätzung aus dem Video</h2>\n<p>Der Check ist auch für Laien machbar, wenn man alles anfasst und ausprobiert. Wer ganz sicher gehen will, kann laut Video einen Gutachter des Caravaning Gutachter Fachverbands buchen, der das Fahrzeug auf Herz und Nieren prüft. Wenn du im Ruhestand länger unterwegs sein willst, gehört auch die Frage dazu, <a href=\"magazin-stauraum-wohnmobil-kauf-rentner-vier-fehler.html\">wie du den Pannenservice vor dem Kauf prüfst</a>.</p>\n<p style=\"margin-bottom:0;\">Für den Kauf von Privat empfiehlt der ADAC seinen Musterkaufvertrag. Nach dem Kauf rät das Video, zuerst einen kurzen Trip über ein langes Wochenende zu machen und nicht gleich in die Bretagne zu fahren.</p>\n</div>"
     }
   ],
   "faq_thema": "zum gebrauchten Campervan",
