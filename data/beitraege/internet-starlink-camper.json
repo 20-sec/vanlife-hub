@@ -1,0 +1,153 @@
+{
+  "slug": "internet-starlink-camper",
+  "out": "magazin-internet-starlink-camper.html",
+  "bereich": "internet",
+  "camper": ["sprinter-ausbau", "vw-grand-california"],
+  "kategorie": "Ratgeber",
+  "top": false,
+  "title": "Starlink im Camper: Kosten, Stromverbrauch und Montage am Van",
+  "crumb": "Starlink im Camper",
+  "meta_title": "Starlink im Camper: Kosten, Strom und Montage",
+  "meta_desc": "Starlink im Camper erklärt: Mini oder Standard, Stromverbrauch, Reise-Tarife, sichere Montage und die Frage, wann ein 5G-Router besser passt.",
+  "teaser": "Was Starlink im Camper kostet, wie viel Strom die Mini-Antenne braucht und wann ein 5G-Router die bessere Lösung ist.",
+  "lead_teaser": "Starlink kann im Camper dort helfen, wo das Mobilfunknetz nicht reicht. Ob sich die Satellitenverbindung für dich lohnt, entscheidet aber nicht nur die Geschwindigkeit. Strombedarf, freie Sicht zum Himmel, Tarif und Montage zählen genauso. Hier vergleichst du Mini und Standard, rechnest den Energiebedarf und findest heraus, wann ein 5G-Router die vernünftigere Wahl ist.",
+  "datum": "2026-12-03",
+  "datum_text": "Dezember 2026",
+  "geaendert": "2026-12-03",
+  "thumb": "img/thumb-internet-starlink-camper.svg",
+  "answer": "Starlink im Camper lohnt sich vor allem, wenn du regelmäßig in Regionen ohne brauchbares Mobilfunknetz arbeitest oder reist. Für die meisten Fahrzeuge ist der Starlink Mini die passendere Variante: laut Starlink 25 bis 40 W Durchschnittsverbrauch, 12 bis 48 V Gleichstrom und integriertes WLAN. Bei zuverlässigem 4G oder 5G ist ein SIM-Router meist sparsamer.",
+  "faq_thema": "zu Starlink im Camper",
+  "transparenz": "Die Redaktion hat Herstellerangaben von Starlink und TP-Link sowie ergänzende Ratgeber zum Einsatz im Camper ausgewertet. VanKompass hat Starlink und den empfohlenen Router nicht selbst getestet. Preise und Tarifbedingungen können sich ändern. Der Beitrag enthält einen Affiliate-Link.",
+  "sections": [
+    {
+      "id": "entscheidung",
+      "h2": "Lohnt sich Starlink im Camper?",
+      "html": "<p>Starlink ist im Camper dann interessant, wenn du an deinen Stellplätzen nicht zuverlässig über Mobilfunk online kommst. Das kann bei abgelegenen Arbeitsplätzen, längeren Aufenthalten außerhalb von Städten oder einer Reise durch mehrere Länder passieren. Die Antenne verbindet sich direkt mit den Satelliten. Du bist deshalb nicht davon abhängig, ob in der jeweiligen Bucht ein Mobilfunkmast steht.</p><p>Der Preis für diese Unabhängigkeit ist ein zusätzlicher Energiebedarf, ein laufender Tarif und eine Antenne, die freie Sicht zum Himmel braucht. Starlink selbst nennt für den Mini durchschnittlich 25 bis 40 W und eine Versorgung mit 12 bis 48 V Gleichstrom. Für einen Wochenendtrip mit gutem 4G oder 5G ist das oft unnötiger Aufwand. Für regelmäßiges Arbeiten an wechselnden Orten kann es die fehlende Netzabdeckung ausgleichen.</p><p>Prüfe deshalb zuerst deine echten Reiseziele. Wenn dort Mobilfunk meistens reicht, lies den <a href=\"magazin-internet-lte-5g-router-wohnmobil-vergleich-fritzbox-netgear-teltonika-camperhelp.html\">Vergleich von LTE- und 5G-Routern im Wohnmobil</a>. Wenn du wiederholt an Grenzen des Mobilfunks stößt, wird Starlink zu einer zweiten Zugangsebene und nicht bloß zu einem teuren Ersatz für einen funktionierenden Tarif.</p>"
+    },
+    {
+      "id": "mini-standard",
+      "h2": "Starlink Mini oder Standard: Was passt in den Van?",
+      "html": "<p>Für einen Camper spricht zunächst viel für den Starlink Mini. Laut dem offiziellen Datenblatt misst die Antenne 259 mal 298,5 mal 38,5 Millimeter und wiegt 1,10 Kilogramm. Der Mini bringt WLAN bereits in der Antenne mit und kann laut Starlink mit 12 bis 48 V Gleichstrom betrieben werden. Das passt besser zu einer Bordelektrik als eine Lösung, die dauerhaft auf einen Wechselrichter und ein separates Netzteil angewiesen ist.</p><table><thead><tr><th>Frage</th><th>Starlink Mini</th><th>Starlink Standard</th></tr></thead><tbody><tr><td>Platz im Fahrzeug</td><td>Kompakter und leichter</td><td>Mehr Platz für Antenne und Router einplanen</td></tr><tr><td>WLAN</td><td>Integriert</td><td>Separater Router laut den Vergleichsseiten</td></tr><tr><td>Strom im Camper</td><td>12 bis 48 V Gleichstrom möglich</td><td>Höherer Installationsaufwand im Fahrzeug</td></tr><tr><td>Typischer Einsatz</td><td>Mobiler Einzelplatz oder kleiner Camper</td><td>Mehr Reichweite und mehr Geräte im größeren Ausbau</td></tr></tbody></table><p>Die Tabelle fasst die Herstellerdaten zum Mini und die Einordnung von Campnetic und Camperpedia für die größere Standard-Variante zusammen. Sie ist keine Geschwindigkeitsgarantie. Entscheidend ist, ob deine Geräte in Reichweite des WLANs liegen und ob du die Antenne am geplanten Stellplatz frei ausrichten kannst. Den <a href=\"magazin-internet-starlink-mini-wohnmobil-test-fan4van.html\">Starlink-Mini-Test im Wohnmobil</a> kannst du ergänzend lesen, wenn du die Mini-Lösung gegen deinen konkreten Ausbau halten möchtest.</p>"
+    },
+    {
+      "id": "strom",
+      "h2": "Wie viel Strom braucht Starlink Mini im Camper?",
+      "html": "<p>Starlink nennt für den Mini einen durchschnittlichen Verbrauch von 25 bis 40 W. Im <a href=\"https://starlink.com/support/article/a7fe6525-5356-a837-48e6-33df176cdbc5\" target=\"_blank\" rel=\"noopener\">offiziellen Hilfeartikel zum Strombedarf des Mini</a> steht außerdem, dass der Mini im Leerlauf etwa 15 W benötigt. Das sind Herstellerangaben und keine Messung an deinem Fahrzeug. Temperatur, Ausrichtung, Auslastung und die übrige Technik können den tatsächlichen Wert beeinflussen.</p><p>Für eine brauchbare Planung kannst du zunächst mit 30 W rechnen. Die Rechnung lautet: Leistung in Watt mal Laufzeit in Stunden ergibt Energie in Wattstunden. Vier Stunden Verbindung bedeuten damit 30 W mal 4 Stunden gleich 120 Wh. Bei acht Stunden sind es 240 Wh, bei einem durchgehenden Tag 720 Wh. Teilst du 240 Wh beispielhaft durch 12 V, entspricht das 20 Ah auf der 12-Volt-Seite, bevor Ladeverluste und der Wirkungsgrad der Batterie berücksichtigt sind.</p><p>Der Rechenweg zeigt, warum Starlink nachts nicht einfach dauerhaft eingeschaltet bleiben sollte, wenn du autark stehen willst. Schalte die Anlage ab, wenn du sie nicht brauchst, und plane Reserve für Kühlschrank, Licht, Heizung, Ladegeräte und Wechselrichter ein. Starlink empfiehlt für USB-C mindestens 100 W Power Delivery bei 20 V und 5 A. Eine direkte Gleichstromversorgung kann den Umweg über einen Wechselrichter vermeiden, muss aber zu Kabeln, Sicherung und Fahrzeuginstallation passen.</p>"
+    },
+    {
+      "id": "kosten",
+      "h2": "Was kostet Starlink im Camper?",
+      "html": "<p>Für die laufenden Kosten zählt der Reise-Tarif. Auf der deutschen <a href=\"https://starlink.com/de/service-plans\" target=\"_blank\" rel=\"noopener\">Starlink-Tarifseite</a> stehen zum Redaktionsstand Dezember 2026 für Roam 100 GB monatlich 45 Euro und für Roam Unlimited monatlich 95 Euro. Starlink kann Preise und Bedingungen ändern. Prüfe deshalb vor der Bestellung immer die aktuelle Tarifseite und nicht nur einen älteren Ratgeber.</p><p>Beim Tarif mit 100 GB wird nach dem Verbrauch des schnellen Datenvolumens laut Starlink weiter Datenverkehr mit niedrigerer Geschwindigkeit ermöglicht. Für E-Mails, Karten und kurze Recherchen kann das reichen. Regelmäßige Videokonferenzen, große Uploads oder Streaming brauchen eine andere Planung. Roam lässt sich außerdem pausieren, wenn du Starlink nur in bestimmten Reisezeiten verwendest. Rechne die Monatskosten deshalb auf deine tatsächlichen Nutzungsmonate um, statt nur den Jahrespreis zu betrachten.</p><p>Die Hardware kommt zusätzlich dazu und ist kein einmaliger Kauf, den du bei der Entscheidung ausblenden solltest. Rechne Anschaffung, Tarif, Halterung, Kabel und den Einbau zusammen. Ein günstiger Monatspreis macht Starlink nicht automatisch günstig, wenn du die Anlage nur an wenigen Tagen nutzt. Umgekehrt kann ein weiterer Tarif billiger sein als mehrere Arbeitstage, an denen du ohne stabile Verbindung ausweichen musst.</p>"
+    },
+    {
+      "id": "montage",
+      "h2": "Wie montierst du Starlink sicher am Camper?",
+      "html": "<p>Starlink braucht freie Sicht zum Himmel. Der Hersteller empfiehlt, den Standort mit dem Obstruction Tool zu prüfen, bevor du eine Halterung befestigst. Äste, Dachaufbauten und andere Hindernisse können die Verbindung unterbrechen. Ein Platz, der auf dem Stellplatz offen aussieht, kann durch die Ausrichtung der Antenne trotzdem ungeeignet sein.</p><p>Für das Stehen reicht beim Mini oft der mitgelieferte Standfuß, sofern die Antenne sicher und frei steht. Eine magnetische Halterung kann praktisch sein, ist aber keine Einladung, die Antenne während der Fahrt auf dem Dach zu lassen. Für bewegte Nutzung verlangt Starlink einen dafür vorgesehenen Tarif und eine dauerhaft sichere Befestigung. Die offizielle Supportseite nennt dafür autorisierte Gebiete und Geschwindigkeiten bis 160 km/h. Befestige die Antenne auf einer strukturell stabilen Fläche und lass die Montage fachlich prüfen, wenn du bei Bohrungen, Abdichtung oder der Kabelführung unsicher bist.</p><p>Besonders bei Aufstelldächern und Hubdächern musst du die Beweglichkeit des Dachs einbeziehen. Ein Kabel darf weder an Scharnieren scheuern noch beim Öffnen unter Spannung geraten. Prüfe die Höhe im Fahrzustand, die Position von Dachträgern und die Möglichkeit, die Antenne vor der Abfahrt abzunehmen. Ein sicherer Standplatz im Camp ist für viele Nutzer sinnvoller als eine komplizierte Dachmontage.</p>"
+    },
+    {
+      "id": "alternative",
+      "h2": "Starlink oder 5G-Router: Welche Verbindung passt?",
+      "html": "<p>Die Entscheidung lässt sich auf die Netzsituation und deinen Arbeitsalltag herunterbrechen. Starlink gewinnt, wenn Mobilfunk wiederholt ausfällt oder gar nicht verfügbar ist. Ein LTE- oder 5G-Router gewinnt, wenn du an den meisten Plätzen Empfang hast und eine sparsame, schnell startbereite Lösung suchst. Ein Router arbeitet außerdem mit deiner vorhandenen SIM oder einem passenden Datentarif. Du bezahlst dann nicht zusätzlich einen Satelliten-Tarif.</p><table><thead><tr><th>Deine Situation</th><th>Sinnvoller erster Schritt</th><th>Warum</th></tr></thead><tbody><tr><td>Stellplätze meist mit 4G oder 5G</td><td>SIM-Router</td><td>Weniger Energie und kein Starlink-Tarif</td></tr><tr><td>Regelmäßig ohne Mobilfunk</td><td>Starlink Mini</td><td>Unabhängiger Zugang mit freier Sicht zum Himmel</td></tr><tr><td>Selten online, nur kurze Reisen</td><td>Handy-Hotspot oder vorhandener Router</td><td>Keine zusätzliche Hardware nötig</td></tr><tr><td>Arbeiten mit Ausfallrisiko</td><td>Mobilfunk plus Starlink</td><td>Zwei getrennte Zugangswege</td></tr></tbody></table><p>Als konkrete Mobilfunk-Alternative kannst du den <a href=\"https://www.amazon.de/dp/B0DBVYKZT8?tag=vankompass-21\" target=\"_blank\" rel=\"noopener sponsored nofollow\" data-affiliate=\"amazon\" title=\"Affiliate-Link\">TP-Link Archer NX200 5G-Router</a><sup class=\"aff\">*</sup> prüfen. Laut TP-Link nimmt er eine Nano-SIM auf, unterstützt 5G und 4G und stellt WLAN 6 bereit. Die Herstellerwerte beschreiben die technische Ausstattung, nicht den Empfang an deinem Stellplatz. Prüfe vor dem Kauf die Netzabdeckung und den Tarif.</p>"
+    },
+    {
+      "id": "ausschluss",
+      "h2": "Wann lohnt sich Starlink im Camper nicht?",
+      "html": "<p>Starlink ist keine automatische Verbesserung für jeden Camper. Wenn du überwiegend auf Campingplätzen mit stabilem 4G oder 5G stehst, bezahlst du für eine Reserve, die du selten nutzt. Wenn deine Batterie knapp kalkuliert ist, kann der laufende Verbrauch wichtiger sein als die maximale Datenrate. Und wenn du nur am Abend Nachrichten liest, reicht ein Handy-Hotspot oft aus.</p><p>Auch der Stellplatz entscheidet. Unter Bäumen, in engen Tälern oder neben hohen Gebäuden kann die freie Sicht fehlen. Du kannst die Antenne dann nicht durch einen stärkeren Tarif reparieren. Prüfe zuerst, ob du den Standort wechseln kannst und ob ein anderer Mobilfunkanbieter deine Routen besser abdeckt. Eine zweite SIM oder ein Router mit Außenantenne kann für deinen Alltag die kleinere Lösung sein.</p><p>Mein Ausschlussfall lautet deshalb: Kaufe Starlink nicht als Reflex auf schlechten Empfang an einem einzigen Platz. Sammle an mehreren typischen Reisezielen die Netzqualität, schätze deine tägliche Onlinezeit und rechne die 25 bis 40 W mit deiner Energiereserve durch. Erst wenn Mobilfunk und Hotspot regelmäßig an eine Grenze kommen, trägt die zusätzliche Satellitenebene ihre Kosten und ihren Montageaufwand.</p>"
+    },
+    {
+      "id": "vor-kauf",
+      "h2": "Was solltest du vor dem Kauf von Starlink im Camper prüfen?",
+      "html": "<p>Gehe die Entscheidung in dieser Reihenfolge durch:</p><ol><li><strong>Reiseziele:</strong> Markiere Stellplätze und Regionen, an denen Mobilfunk regelmäßig fehlt oder zu langsam ist.</li><li><strong>Nutzungszeit:</strong> Schätze, wie viele Stunden pro Tag die Verbindung wirklich läuft. Nutze für die erste Rechnung 30 W und vergleiche das Ergebnis mit deiner nutzbaren Batteriekapazität.</li><li><strong>Tarif:</strong> Entscheide, ob 100 GB für deine Arbeit reichen oder ob du mehr Daten brauchst. Berücksichtige Pausen zwischen den Reisen.</li><li><strong>Standort:</strong> Prüfe freie Sicht zum Himmel mit dem Starlink-Werkzeug und plane die Antenne so, dass sie vor der Abfahrt sicher verstaut wird.</li><li><strong>Ausweichweg:</strong> Halte einen Mobilfunkzugang bereit, wenn Wetter, Bäume oder ein ungünstiger Stellplatz die Satellitenverbindung begrenzen.</li></ol><p>Wenn du diese fünf Fragen beantwortest, hast du eine belastbarere Grundlage als ein pauschales „Starlink ist schnell“. Für viele Camper ist der Mini die passende Satellitenlösung. Für viele andere ist ein guter 5G-Router die bessere Investition. Die richtige Antwort hängt an deinem Stellplatz, deinem Datenverbrauch und deiner Bereitschaft, Strom und Tarif für mehr Unabhängigkeit einzuplanen.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Kann ich Starlink im Camper während der Fahrt nutzen?",
+      "a": [
+        "Das ist nur mit einem dafür vorgesehenen Starlink-Roam-Tarif, einer zugelassenen Nutzung und einer sicher befestigten Antenne sinnvoll. Starlink nennt für autorisierte Gebiete Geschwindigkeiten bis 160 km/h. Eine lose Antenne auf dem Dach gehört nicht dazu. Prüfe Tarif, Fahrzeugmontage und die aktuell geltenden Bedingungen vor jeder Fahrt."
+      ]
+    },
+    {
+      "q": "Wie viel Strom braucht Starlink Mini im Wohnmobil?",
+      "a": [
+        "Starlink nennt für den Mini durchschnittlich 25 bis 40 W und etwa 15 W im Leerlauf. Bei einer beispielhaften Rechnung mit 30 W brauchst du für acht Stunden 240 Wh. Das ist eine Planungsgröße aus Herstellerangaben, keine Messung an deinem Camper. Ladeverluste und weitere Verbraucher kommen noch dazu."
+      ]
+    },
+    {
+      "q": "Braucht Starlink im Camper freie Sicht zum Himmel?",
+      "a": [
+        "Ja. Starlink empfiehlt, den Standort mit dem Obstruction Tool zu prüfen. Bäume, Dachaufbauten, Felsen und Gebäude können die Verbindung stören. Stelle die Antenne möglichst offen auf und plane bei einer festen Montage die tatsächliche Ausrichtung und Höhe des Fahrzeugs ein."
+      ]
+    },
+    {
+      "q": "Kann ich Starlink im Camper pausieren?",
+      "a": [
+        "Beim Starlink-Roam-Angebot ist eine Pause beziehungsweise ein Standby vorgesehen. Die genaue Abrechnung und die verfügbaren Optionen können sich ändern. Prüfe die aktuellen Bedingungen in deinem Konto und auf der deutschen Tarifseite. Für wenige Reisetage kann ein pausierbarer Tarif die Jahreskosten gegenüber einem durchgehend aktiven Anschluss senken."
+      ]
+    },
+    {
+      "q": "Ist ein 5G-Router für den Camper besser als Starlink?",
+      "a": [
+        "Wenn deine typischen Stellplätze zuverlässig 4G oder 5G bieten, ist ein SIM-Router meist sparsamer und einfacher. Starlink ist im Vorteil, wenn Mobilfunk regelmäßig fehlt. Für beruflich wichtige Verbindungen kann die Kombination aus Mobilfunk und Starlink sinnvoll sein. Entscheide nach Netzabdeckung, Laufzeit, Datenvolumen und Energiereserve."
+      ]
+    }
+  ],
+  "quellen": [
+    {
+      "name": "Starlink: Deutsche Servicepläne",
+      "url": "https://starlink.com/de/service-plans",
+      "stand": "Dezember 2026"
+    },
+    {
+      "name": "Starlink: Stromversorgung des Starlink Mini",
+      "url": "https://starlink.com/support/article/a7fe6525-5356-a837-48e6-33df176cdbc5",
+      "stand": "Dezember 2026"
+    },
+    {
+      "name": "Starlink: Specification Sheet Mini",
+      "url": "https://starlink.com/public-files/specification_sheet_mini.pdf",
+      "stand": "Dezember 2026"
+    },
+    {
+      "name": "Starlink: Nutzung unterwegs und während der Fahrt",
+      "url": "https://starlink.com/de/support/article/50e933eb-54f5-1a77-cc85-c6c8325564cf",
+      "stand": "Dezember 2026"
+    },
+    {
+      "name": "Starlink: Mini Einrichtung und Lieferumfang",
+      "url": "https://starlink.com/me/support/article/93709b47-83f7-feb7-965b-fad63e264929",
+      "stand": "Dezember 2026"
+    },
+    {
+      "name": "TP-Link: Archer NX200 5G-Router",
+      "url": "https://www.tp-link.com/de/home-networking/5g-4g-router/archer-nx200/",
+      "stand": "Dezember 2026"
+    },
+    {
+      "name": "Campnetic: Starlink im Wohnmobil und Camper",
+      "url": "https://www.campnetic.com/pages/starlink-wohnmobil",
+      "stand": "Dezember 2026"
+    },
+    {
+      "name": "Camperpedia: Starlink für Camper",
+      "url": "https://camperpedia.de/ratgeber/starlink-fuer-camper/",
+      "stand": "Dezember 2026"
+    }
+  ],
+  "affiliate": [
+    {
+      "name": "TP-Link Archer NX200 5G-Router",
+      "url": "https://www.amazon.de/dp/B0DBVYKZT8?tag=vankompass-21",
+      "programm": "amazon"
+    }
+  ],
+  "cta": {
+    "titel": "Wenn Mobilfunk reicht",
+    "text": "Wenn deine Stellplätze zuverlässig 4G oder 5G bieten, ist ein SIM-Router die schlankere Starlink-Alternative. Der TP-Link Archer NX200 nimmt eine Nano-SIM auf und stellt laut TP-Link 5G oder 4G per WLAN 6 bereit.",
+    "url": "https://www.amazon.de/dp/B0DBVYKZT8?tag=vankompass-21",
+    "button": "Bei Amazon ansehen",
+    "bild": "img/cta-internet-starlink-camper.svg",
+    "bild_alt": "5G-Router als Starlink-Alternative im Camper",
+    "programm": "amazon"
+  }
+}
