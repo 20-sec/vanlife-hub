@@ -13,7 +13,7 @@
   "lead_teaser": "Wenn du wissen willst, ob Starlink Mini im Wohnmobil wirklich reisetauglich ist, bekommst du hier die Antwort aus dem Test von fan 4 van: rund 1,5 kg, WLAN-Router in der Antenne integriert, 399 € für die Hardware und Tarife ab 40 € im Monat. Dazu Speedtests draußen, auf dem Dach, hinter dem Dachfenster und während der Fahrt, plus die Bastellösung für den Betrieb per USB-C mit 100 Watt.",
   "datum": "2026-10-12",
   "datum_text": "Oktober 2026",
-  "geaendert": "2026-12-02",
+  "geaendert": "2026-12-03",
   "thumb": "img/thumb-starlink-mini-wohnmobil-test-fan4van.svg",
   "video": {
     "id": "MWSOntISuyM",
@@ -95,7 +95,7 @@
     {
       "id": "usb-c",
       "h2": "Starlink Mini mit USB-C und 12 Volt betreiben",
-      "html": "<p>Die Mini lässt sich laut Video nicht nur mit 230 Volt versorgen, sondern über einen <strong>DC-5521-Eingang</strong> (5,5 mm auf 2,1 mm) mit 100 Watt, 20 Volt bei 5 Ampere. Ein passendes Kabel vom Hersteller gab es zum Zeitpunkt des Videos nicht. Der Tester baut sich deshalb selbst eines aus drei Teilen:</p>\n<ul>\n<li><strong>USB-C-Kabel</strong>, das 100 Watt durchlässt</li>\n<li><strong>DC-5521-Kabel</strong> (Pigtail), wie es zum Laden von Powerstations verwendet wird. Die Maße 5,5 auf 2,1 mm sind wichtig, sonst passt der Stecker nicht in die Buchse der Antenne.</li>\n<li><strong>USB-C-Trigger</strong>: ein kleines Modul, das dem Netzteil oder Akku per Taster mitteilt, dass das Gerät 20 Volt braucht</li>\n</ul>\n<p>Zusammenbau: Rotes Kabel an Plus, schwarzes an Minus des Triggers schrauben, Trigger per Taster so lange umschalten, bis die LED blau leuchtet (20 Volt), dann USB-C an den USB-C-Anschluss im Fahrzeug und den DC-Stecker in die Antenne. Im Video verbindet sich die Antenne damit sofort.</p>\n<div class=\"praxis\">\n<h4>Worauf du bei der Bastellösung achten musst</h4>\n<p>Das selbst gebaute Kabel hat an der Antenne keine Wasserbarriere wie das Originalkabel. Außerdem müssen die USB-C-Leitungen im Fahrzeug 100 Watt liefern können. Wenn du eine Powerstation nutzt, lohnt ein Blick auf den einzelnen Anschluss: Der <a href=\"magazin-strom-aferiy-p180-pro-ford-nugget.html\">Vergleich der USB-C-Ausgänge an der AFERIY P180 PRO</a> zeigt, wie unterschiedlich ihre Leistung ausfällt. Der Tester hat in seinem Fahrzeug Leitungen verlegt, die das leisten. In der Videobeschreibung verlinkt er zusätzlich ein fertiges USB-C-auf-Starlink-Mini-Kabel und eine USB-C-Einbausteckdose mit bis zu 100 Watt.</p>\n</div>\n<p>Als Alternative ohne Bastelei nennt er USB-C-auf-DC-Kabel, wie sie zum Laden von Notebooks verwendet werden. Die hatte er zum Zeitpunkt des Videos bestellt, aber noch nicht getestet.</p>"
+      "html": "<p>Die Mini lässt sich laut Video nicht nur mit 230 Volt versorgen, sondern über einen <strong>DC-5521-Eingang</strong> (5,5 mm auf 2,1 mm) mit 100 Watt, 20 Volt bei 5 Ampere. Ein passendes Kabel vom Hersteller gab es zum Zeitpunkt des Videos nicht. Der Tester baut sich deshalb selbst eines aus drei Teilen:</p>\n<ul>\n<li><strong>USB-C-Kabel</strong>, das 100 Watt durchlässt</li>\n<li><strong>DC-5521-Kabel</strong> (Pigtail), wie es zum Laden von Powerstations verwendet wird. Die Maße 5,5 auf 2,1 mm sind wichtig, sonst passt der Stecker nicht in die Buchse der Antenne.</li>\n<li><strong>USB-C-Trigger</strong>: ein kleines Modul, das dem Netzteil oder Akku per Taster mitteilt, dass das Gerät 20 Volt braucht</li>\n</ul>\n<p>Zusammenbau: Rotes Kabel an Plus, schwarzes an Minus des Triggers schrauben, Trigger per Taster so lange umschalten, bis die LED blau leuchtet (20 Volt), dann USB-C an den USB-C-Anschluss im Fahrzeug und den DC-Stecker in die Antenne. Im Video verbindet sich die Antenne damit sofort.</p>\n<div class=\"praxis\">\n<h4>Worauf du bei der Bastellösung achten musst</h4>\n<p>Das selbst gebaute Kabel hat an der Antenne keine Wasserbarriere wie das Originalkabel. Außerdem müssen die USB-C-Leitungen im Fahrzeug 100 Watt liefern können. Wenn du eine Powerstation nutzt, lohnt ein Blick auf den einzelnen Anschluss: Der <a href=\"magazin-strom-aferiy-p180-pro-ford-nugget.html\">Vergleich der USB-C-Ausgänge an der AFERIY P180 PRO</a> zeigt, wie unterschiedlich ihre Leistung ausfällt. Der Tester hat in seinem Fahrzeug Leitungen verlegt, die das leisten. In der Videobeschreibung verlinkt er zusätzlich ein fertiges USB-C-auf-Starlink-Mini-Kabel und eine USB-C-Einbausteckdose mit bis zu 100 Watt.</p>\n</div>\n<p>Als Alternative ohne Bastelei nennt er USB-C-auf-DC-Kabel, wie sie zum Laden von Notebooks verwendet werden. Die hatte er zum Zeitpunkt des Videos bestellt, aber noch nicht getestet.</p>\n<p>Für solche mobilen USB-C-Versuche kann eine Powerstation als zusätzliche Stromversorgung dienen. Eine mögliche Option ist die <strong><a href=\"https://www.amazon.de/dp/B0GRHP57JJ?th=1&linkCode=ll2&tag=vankompass-21&linkId=e14fe2fead29ecd96b79074a8203204e&ref_=as_li_ss_tl\" target=\"_blank\" rel=\"noopener sponsored nofollow\" data-affiliate=\"amazon\" title=\"Affiliate-Link\">AFERIY P180 PRO Powerstation</a><sup class=\"aff\">*</sup></strong>; prüfe vor dem Kauf, ob Ausgänge und Leistungsdaten zu deinem Kabel und zur Starlink-Mini passen.</p>\n<p>Zum Weiterlesen: Wenn Mobilfunk statt Satellit genügt, vergleiche die <a href=\"magazin-internet-lte-5g-router-wohnmobil-vergleich-fritzbox-netgear-teltonika-camperhelp.html\">LTE- und 5G-Router</a>. Für die Bordstromplanung hilft die <a href=\"magazin-solar-solaranlage-wohnmobil-watt-berechnung.html\">Solar-Berechnung</a>. Aktuelle Hinweise liefert <a href=\"https://www.starlink.com/de/\" target=\"_blank\" rel=\"noopener\">Starlink</a> selbst; das Ausgangsmaterial stammt vom <a href=\"https://www.youtube.com/@fan4van\" target=\"_blank\" rel=\"noopener\">Kanal fan 4 van</a>.</p>"
     },
     {
       "id": "praxis-camper",
@@ -175,5 +175,21 @@
       ]
     }
   ],
-  "transparenz": "Dieser Magazin-Beitrag fasst die Inhalte des oben eingebetteten YouTube-Videos zusammen. Das Video stammt vom Kanal fan 4 van und ist laut Angabe des Testers nicht gesponsert, die Antenne hat er selbst gekauft. VanKompass hat das Produkt nicht selbst getestet. Alle Angaben basieren auf dem Video. Die Videobeschreibung kennzeichnet mit Sternchen markierte Händler-Links als Affiliate-Links, über die der Kanal bei einem Kauf eine Provision erhält. Links zu Produkten auf VanKompass können Affiliate-Links enthalten."
+  "transparenz": "Dieser Magazin-Beitrag fasst die Inhalte des oben eingebetteten YouTube-Videos zusammen. Das Video stammt vom Kanal fan 4 van und ist laut Angabe des Testers nicht gesponsert, die Antenne hat er selbst gekauft. VanKompass hat das Produkt nicht selbst getestet. Alle Angaben basieren auf dem Video. Die Videobeschreibung kennzeichnet mit Sternchen markierte Händler-Links als Affiliate-Links, über die der Kanal bei einem Kauf eine Provision erhält. Links zu Produkten auf VanKompass können Affiliate-Links enthalten.",
+  "affiliate": [
+    {
+      "name": "AFERIY P180 PRO Powerstation",
+      "url": "https://www.amazon.de/dp/B0GRHP57JJ?th=1&linkCode=ll2&tag=vankompass-21&linkId=e14fe2fead29ecd96b79074a8203204e&ref_=as_li_ss_tl",
+      "programm": "amazon"
+    }
+  ],
+  "cta": {
+    "titel": "Mobile Stromversorgung für die Starlink-Mini",
+    "text": "Eine Powerstation kann beim Testen und bei der mobilen Stromversorgung helfen. Prüfe die Leistungsdaten immer gegen den Eingang deiner Starlink-Mini.",
+    "url": "https://www.amazon.de/dp/B0GRHP57JJ?th=1&linkCode=ll2&tag=vankompass-21&linkId=e14fe2fead29ecd96b79074a8203204e&ref_=as_li_ss_tl",
+    "button": "AFERIY P180 PRO bei Amazon ansehen",
+    "bild": "img/produkt-aferiy-p180-pro.svg",
+    "bild_alt": "Themenbild: Powerstation für den Camper",
+    "programm": "amazon"
+  }
 }

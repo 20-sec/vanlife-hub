@@ -13,7 +13,7 @@
   "lead_teaser": "Wenn du eine Solartasche für den Camper kaufen willst und nicht weißt, welche Größe sich lohnt: Dieser Beitrag fasst den Vergleich von Bergbrise Camping zusammen. Vier faltbare Solarpanels mit 140, 200, 330 und 400 WP werden in der Herbstsonne aufgebaut und am selben Laderegler gemessen. Du erfährst, wie viel Watt wirklich ankommt, wie lange eine 100-Ah-Batterie zum Laden braucht und welche Tasche sich wie aufbauen und verstauen lässt.",
   "datum": "2026-10-13",
   "datum_text": "Oktober 2026",
-  "geaendert": "2026-10-13",
+  "geaendert": "2026-12-03",
   "thumb": "img/thumb-solartasche-kaufberatung-wattstunde-ecoflow-bergbrise.svg",
   "video": {
     "id": "7Chdi5_CLXE",
@@ -40,7 +40,7 @@
     {
       "id": "testaufbau",
       "h2": "So wurde gemessen: Laderegler, Batterie, Sonne",
-      "html": "<p>Der Tester hat auf dem Aufstelldach seines Campers zwei Solarmodule mit je 95 Watt, zusammen also 190 Watt. Das reicht laut Video im Sommer, um die Batterien voll zu halten, im Herbst und Winter nicht mehr. Ein zusätzliches Modul auf das Aufstelldach zu kleben war für ihn wegen der Garantie keine Option. Deshalb hat er einen <strong>zweiten Laderegler</strong> eingebaut, einen Victron 100/30 mit eigenem Kabelanschluss, an dem die Solartasche angesteckt wird. Der Regler ist laut dem Tester groß genug für alle vier Taschen im Vergleich.</p>\n<p>Damit die Werte vergleichbar werden, rechnet er mit einer Beispielbatterie: einer <strong>100-Ah-Lithium-Batterie</strong>, die komplett geladen werden soll. Aus dem gemessenen Ladestrom in Ampere ergibt sich dann die Ladezeit in Stunden.</p>\n<div class=\"praxis\">\n<h4>Bedingungen im Video</h4>\n<p>Gemessen wird an einem sonnigen Herbsttag mit tief stehender Sonne. Der Tester weist darauf hin, dass die Taschen sehr gut in der Sonne stehen und dass zehn Sonnenstunden im Herbst nicht realistisch sind. Die errechneten Ladezeiten sind also Rechenwerte bei guter Sonne, keine Tageswerte.</p>\n</div>"
+      "html": "<p>Der Tester hat auf dem Aufstelldach seines Campers zwei Solarmodule mit je 95 Watt, zusammen also 190 Watt. Das reicht laut Video im Sommer, um die Batterien voll zu halten, im Herbst und Winter nicht mehr. Ein zusätzliches Modul auf das Aufstelldach zu kleben war für ihn wegen der Garantie keine Option. Deshalb hat er einen <strong>zweiten Laderegler</strong> eingebaut, einen Victron 100/30 mit eigenem Kabelanschluss, an dem die Solartasche angesteckt wird. Der Regler ist laut dem Tester groß genug für alle vier Taschen im Vergleich.</p>\n<p>Damit die Werte vergleichbar werden, rechnet er mit einer Beispielbatterie: einer <strong>100-Ah-Lithium-Batterie</strong>, die komplett geladen werden soll. Aus dem gemessenen Ladestrom in Ampere ergibt sich dann die Ladezeit in Stunden.</p>\n<div class=\"praxis\">\n<h4>Bedingungen im Video</h4>\n<p>Gemessen wird an einem sonnigen Herbsttag mit tief stehender Sonne. Der Tester weist darauf hin, dass die Taschen sehr gut in der Sonne stehen und dass zehn Sonnenstunden im Herbst nicht realistisch sind. Die errechneten Ladezeiten sind also Rechenwerte bei guter Sonne, keine Tageswerte.</p>\n</div>\n<p>Der im Video genannte separate Laderegler ist auch als Produktbeispiel verfügbar: Der <strong><a href=\"https://www.amazon.de/dp/B073ZJ3L13?th=1&linkCode=ll2&tag=vankompass-21&linkId=d33e6cbdfbcfbfff3e14df2726d206c2&ref_=as_li_ss_tl\" target=\"_blank\" rel=\"noopener sponsored nofollow\" data-affiliate=\"amazon\" title=\"Affiliate-Link\">Victron SmartSolar MPPT 100/30</a><sup class=\"aff\">*</sup></strong> lässt sich per Bluetooth konfigurieren. Prüfe vor dem Kauf, ob Spannung, Strom und Stecker deiner Solartasche zusammenpassen.</p>\n<p>Zum Weiterlesen: Die Wahl des Reglertyps erklärt der <a href=\"magazin-solar-mppt-oder-pwm-laderegler-wohnmobil.html\">MPPT- oder PWM-Vergleich</a>; die grundsätzliche Auslegung steht in der <a href=\"magazin-solar-solaranlage-wohnmobil-watt-berechnung.html\">Solar-Berechnung</a>. Ergänzende Herstellerinformationen findest du bei <a href=\"https://www.victronenergy.com/\" target=\"_blank\" rel=\"noopener\">Victron Energy</a> und beim <a href=\"https://www.youtube.com/@bergbrise\" target=\"_blank\" rel=\"noopener\">Kanal Bergbrise</a>.</p>"
     },
     {
       "id": "technische-daten",
@@ -162,5 +162,21 @@
       ]
     }
   ],
-  "transparenz": "Dieser Magazin-Beitrag fasst die Inhalte des oben eingebetteten YouTube-Videos zusammen. Das Video stammt vom Kanal Bergbrise Camping und ist dort als Werbung gekennzeichnet; Wattstunde hat dem Kanal die 140-WP-Solartasche zugeschickt, die Videobeschreibung enthält Affiliate-Links und einen Rabattcode. VanKompass hat die Solartaschen nicht selbst getestet. Alle Angaben basieren auf dem Video und seiner Beschreibung. Links zu Produkten können Affiliate-Links enthalten."
+  "transparenz": "Dieser Magazin-Beitrag fasst die Inhalte des oben eingebetteten YouTube-Videos zusammen. Das Video stammt vom Kanal Bergbrise Camping und ist dort als Werbung gekennzeichnet; Wattstunde hat dem Kanal die 140-WP-Solartasche zugeschickt, die Videobeschreibung enthält Affiliate-Links und einen Rabattcode. VanKompass hat die Solartaschen nicht selbst getestet. Alle Angaben basieren auf dem Video und seiner Beschreibung. Links zu Produkten können Affiliate-Links enthalten.",
+  "affiliate": [
+    {
+      "name": "Victron SmartSolar MPPT 100/30",
+      "url": "https://www.amazon.de/dp/B073ZJ3L13?th=1&linkCode=ll2&tag=vankompass-21&linkId=d33e6cbdfbcfbfff3e14df2726d206c2&ref_=as_li_ss_tl",
+      "programm": "amazon"
+    }
+  ],
+  "cta": {
+    "titel": "Separater MPPT-Regler für die Solartasche",
+    "text": "Ein eigener MPPT-Regler kann eine Solartasche unabhängig vom Dachsystem einbinden. Entscheidend sind die elektrischen Daten und die passenden Stecker.",
+    "url": "https://www.amazon.de/dp/B073ZJ3L13?th=1&linkCode=ll2&tag=vankompass-21&linkId=d33e6cbdfbcfbfff3e14df2726d206c2&ref_=as_li_ss_tl",
+    "button": "Victron MPPT bei Amazon ansehen",
+    "bild": "img/cta-mppt-oder-pwm-laderegler-wohnmobil.svg",
+    "bild_alt": "Themenbild: MPPT-Laderegler für eine Solartasche",
+    "programm": "amazon"
+  }
 }

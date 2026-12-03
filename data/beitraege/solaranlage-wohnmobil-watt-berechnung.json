@@ -13,7 +13,7 @@
   "lead_teaser": "Du willst wissen, wie viel Solar und Batterie dein Wohnmobil braucht, ohne teure Fehlinvestitionen? Im Video wird der Rechenweg Schritt für Schritt gezeigt: vom Tagesverbrauch in Amperestunden über die Sonnenstunden bis zur Batteriegröße. Dazu gibt es vier Nutzertypen mit Empfehlungen und die Praxiserfahrungen der Tester.",
   "datum": "2026-10-11",
   "datum_text": "Oktober 2026",
-  "geaendert": "2026-10-11",
+  "geaendert": "2026-12-03",
   "thumb": "img/thumb-solaranlage-wohnmobil-watt-berechnung.svg",
   "video": {
     "id": "oC6MNvUqWoc",
@@ -91,7 +91,7 @@
     {
       "id": "fazit-video",
       "h2": "Fazit aus dem Video",
-      "html": "<div class=\"fazit\">\n<h2 style=\"font-size:22px;\">Einschätzung der Tester</h2>\n<p>Laut Video ist die Berechnung kein Hexenwerk: Man ermittelt den Tagesverbrauch in Ah, kennt die Sonnenstunden am Einsatzort und dimensioniert danach Solar und Batterie. So lassen sich teure Fehlinvestitionen vermeiden. Wie viel Reserve man einplant, muss laut Tester jeder selbst entscheiden.</p>\n<p style=\"margin-bottom:0;\">Die Videobeschreibung verlinkt einen Blogartikel und einen Amazon-Shop.</p>\n</div>"
+      "html": "<div class=\"fazit\">\n<h2 style=\"font-size:22px;\">Einschätzung der Tester</h2>\n<p>Laut Video ist die Berechnung kein Hexenwerk: Man ermittelt den Tagesverbrauch in Ah, kennt die Sonnenstunden am Einsatzort und dimensioniert danach Solar und Batterie. So lassen sich teure Fehlinvestitionen vermeiden. Wie viel Reserve man einplant, muss laut Tester jeder selbst entscheiden.</p>\n<p style=\"margin-bottom:0;\">Die Videobeschreibung verlinkt einen Blogartikel und einen Amazon-Shop.</p>\n</div>\n<p>Wenn du die berechnete Solaranlage mit einem konkreten Regler weiterplanen willst, kannst du den <strong><a href=\"https://www.amazon.de/dp/B073ZJ3L13?th=1&linkCode=ll2&tag=vankompass-21&linkId=d33e6cbdfbcfbfff3e14df2726d206c2&ref_=as_li_ss_tl\" target=\"_blank\" rel=\"noopener sponsored nofollow\" data-affiliate=\"amazon\" title=\"Affiliate-Link\">Victron SmartSolar MPPT 100/30</a><sup class=\"aff\">*</sup></strong> als Vergleichsmodell heranziehen. Die Auswahl richtet sich nach Modulspannung, maximalem Ladestrom und Batterietyp.</p>\n<p>Zum Weiterlesen: Der konkrete Regler-Vergleich steht im Beitrag <a href=\"magazin-solar-mppt-oder-pwm-laderegler-wohnmobil.html\">MPPT oder PWM</a>; mobile Module behandelt die <a href=\"magazin-solar-solartasche-kaufberatung-wattstunde-ecoflow-bergbrise.html\">Solartaschen-Kaufberatung</a>. Technische Grundlagen liefert <a href=\"https://www.victronenergy.com/\" target=\"_blank\" rel=\"noopener\">Victron Energy</a>; das Rechenbeispiel stammt aus dem <a href=\"https://www.youtube.com/@poesslcenterfrankfurt\" target=\"_blank\" rel=\"noopener\">Kanal Pösslcenter Frankfurt</a>.</p>"
     }
   ],
   "faq_thema": "zur Solaranlage im Wohnmobil",
@@ -145,5 +145,21 @@
       ]
     }
   ],
-  "transparenz": "Dieser Magazin-Beitrag fasst die Inhalte des eingebetteten YouTube-Videos zusammen. Das Video ist auf YouTube im Kanal Pössl Center Frankfurt veröffentlicht. Die Beschreibung des Videos enthält mit Sternchen markierte Amazon-Affiliate-Links. Das Video ist nicht als Werbung gekennzeichnet. Alle Angaben basieren auf dem Video. Links zu Produkten auf VanKompass können Affiliate-Links enthalten."
+  "transparenz": "Dieser Magazin-Beitrag fasst die Inhalte des eingebetteten YouTube-Videos zusammen. Das Video ist auf YouTube im Kanal Pössl Center Frankfurt veröffentlicht. Die Beschreibung des Videos enthält mit Sternchen markierte Amazon-Affiliate-Links. Das Video ist nicht als Werbung gekennzeichnet. Alle Angaben basieren auf dem Video. Links zu Produkten auf VanKompass können Affiliate-Links enthalten.",
+  "affiliate": [
+    {
+      "name": "Victron SmartSolar MPPT 100/30",
+      "url": "https://www.amazon.de/dp/B073ZJ3L13?th=1&linkCode=ll2&tag=vankompass-21&linkId=d33e6cbdfbcfbfff3e14df2726d206c2&ref_=as_li_ss_tl",
+      "programm": "amazon"
+    }
+  ],
+  "cta": {
+    "titel": "MPPT-Regler passend zur Solarplanung",
+    "text": "Der Victron SmartSolar MPPT 100/30 ist ein konkretes Vergleichsmodell für die weitere Planung. Prüfe die Daten immer gegen deine Modul- und Batterieauslegung.",
+    "url": "https://www.amazon.de/dp/B073ZJ3L13?th=1&linkCode=ll2&tag=vankompass-21&linkId=d33e6cbdfbcfbfff3e14df2726d206c2&ref_=as_li_ss_tl",
+    "button": "Victron MPPT bei Amazon ansehen",
+    "bild": "img/cta-mppt-oder-pwm-laderegler-wohnmobil.svg",
+    "bild_alt": "Themenbild: Solarplanung und MPPT-Regler",
+    "programm": "amazon"
+  }
 }

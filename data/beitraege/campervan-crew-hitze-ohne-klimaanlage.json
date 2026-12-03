@@ -13,7 +13,7 @@
   "lead_teaser": "Du willst im Sommer im Camper nicht schwitzen, hast aber keine Klimaanlage? Die Campervan Crew zeigt in einem Video, wie sie es auf dem Fiat Ducato macht: Frontscheibe abdecken, Schatten schaffen, draußen kochen und sich mit Sprühflasche und Ventilator selbst abkühlen. Dieser Beitrag fasst die Tipps zusammen, mit den Zahlen und Grenzen aus dem Video.",
   "datum": "2026-10-11",
   "datum_text": "Oktober 2026",
-  "geaendert": "2026-12-02",
+  "geaendert": "2026-12-03",
   "thumb": "img/thumb-campervan-crew-hitze-ohne-klimaanlage.svg",
   "video": {
     "id": "rgUpVI_RJVo",
@@ -35,7 +35,7 @@
     {
       "id": "ueberblick",
       "h2": "Was zeigt das Video?",
-      "html": "<p>Die Campervan Crew, ein YouTube-Kanal mit rund 30.700 Abonnenten, stellt in <strong>7:35 Minuten</strong> Tipps gegen Hitze im Camper vor. Gedreht wird im eigenen Fiat Ducato, den die Crew nach eigenen Angaben seit Jahren nutzt. Das Video behandelt vier Bereiche: Sonne von der Frontscheibe fernhalten, Schatten schaffen, die Wärmelast im Innenraum vermeiden und den eigenen Körper statt den Camper kühlen.</p>\n<p>Die Beschreibung nennt als Ausgangslage 40 Grad und pralle Sonne. Die Crew betont, dass eine echte Klimaanlage nicht ersetzt wird. Ziel der Tipps sei, es im Camper erträglich zu machen.</p>"
+      "html": "<p>Die Campervan Crew, ein YouTube-Kanal mit rund 30.700 Abonnenten, stellt in <strong>7:35 Minuten</strong> Tipps gegen Hitze im Camper vor. Gedreht wird im eigenen Fiat Ducato, den die Crew nach eigenen Angaben seit Jahren nutzt. Das Video behandelt vier Bereiche: Sonne von der Frontscheibe fernhalten, Schatten schaffen, die Wärmelast im Innenraum vermeiden und den eigenen Körper statt den Camper kühlen.</p>\n<p>Die Beschreibung nennt als Ausgangslage 40 Grad und pralle Sonne. Die Crew betont, dass eine echte Klimaanlage nicht ersetzt wird. Ziel der Tipps sei, es im Camper erträglich zu machen.</p>\n<p>Wenn du bei Hitze zumindest Kleingeräte und Lüfter unabhängig vom Landstrom betreiben willst, kann eine Powerstation eine Ergänzung sein. Die <strong><a href=\"https://www.amazon.de/dp/B0GRHP57JJ?th=1&linkCode=ll2&tag=vankompass-21&linkId=e14fe2fead29ecd96b79074a8203204e&ref_=as_li_ss_tl\" target=\"_blank\" rel=\"noopener sponsored nofollow\" data-affiliate=\"amazon\" title=\"Affiliate-Link\">AFERIY P180 PRO Powerstation</a><sup class=\"aff\">*</sup></strong> ist dafür eine konkrete Vergleichsoption; prüfe die Leistungsdaten gegen deinen tatsächlichen Verbrauch.</p>\n<p>Zum Weiterlesen: Wie du den Strombedarf für mobile Verbraucher einordnest, steht in der <a href=\"magazin-solar-solaranlage-wohnmobil-watt-berechnung.html\">Solar-Berechnung</a>; weitere Alltagstipps für den ersten Tag gibt es bei den <a href=\"magazin-stauraum-campervan-crew-5-tipps-erster-tag.html\">Campervan-Crew-Tipps</a>. Ergänzende Informationen zu Stromlösungen findest du bei <a href=\"https://www.aferiy.com/\" target=\"_blank\" rel=\"noopener\">AFERIY</a> und im <a href=\"https://www.youtube.com/@campervancrew\" target=\"_blank\" rel=\"noopener\">Kanal Campervan Crew</a>.</p>"
     },
     {
       "id": "zahlen",
@@ -175,5 +175,21 @@
       ]
     }
   ],
-  "transparenz": "Dieser Magazin-Beitrag fasst die Inhalte des oben eingebetteten YouTube-Videos zusammen. Das Video stammt vom Kanal Campervan Crew und ist laut Beschreibung nicht gesponsert. Die Beschreibung enthält Affiliate-Links, darunter Amazon-Partnerlinks und Links anderer Partnerprogramme, über die der Kanal ohne Mehrkosten für Käufer mitverdient. Außerdem nennt sie Rabattcodes des Kanals für Alb Filter (5 Prozent) und Matebrush (10 Prozent). VanKompass hat die Tipps nicht selbst getestet. Alle Angaben basieren auf dem Video und seiner Beschreibung."
+  "transparenz": "Dieser Magazin-Beitrag fasst die Inhalte des oben eingebetteten YouTube-Videos zusammen. Das Video stammt vom Kanal Campervan Crew und ist laut Beschreibung nicht gesponsert. Die Beschreibung enthält Affiliate-Links, darunter Amazon-Partnerlinks und Links anderer Partnerprogramme, über die der Kanal ohne Mehrkosten für Käufer mitverdient. Außerdem nennt sie Rabattcodes des Kanals für Alb Filter (5 Prozent) und Matebrush (10 Prozent). VanKompass hat die Tipps nicht selbst getestet. Alle Angaben basieren auf dem Video und seiner Beschreibung.",
+  "affiliate": [
+    {
+      "name": "AFERIY P180 PRO Powerstation",
+      "url": "https://www.amazon.de/dp/B0GRHP57JJ?th=1&linkCode=ll2&tag=vankompass-21&linkId=e14fe2fead29ecd96b79074a8203204e&ref_=as_li_ss_tl",
+      "programm": "amazon"
+    }
+  ],
+  "cta": {
+    "titel": "Mobile Stromreserve an heißen Tagen",
+    "text": "Eine Powerstation ersetzt keine Klimaanlage, kann aber bei Kleingeräten und Lüftern zusätzliche Flexibilität geben. Prüfe zuerst deinen Verbrauch.",
+    "url": "https://www.amazon.de/dp/B0GRHP57JJ?th=1&linkCode=ll2&tag=vankompass-21&linkId=e14fe2fead29ecd96b79074a8203204e&ref_=as_li_ss_tl",
+    "button": "AFERIY P180 PRO bei Amazon ansehen",
+    "bild": "img/produkt-aferiy-p180-pro.svg",
+    "bild_alt": "Themenbild: Mobile Stromversorgung im Camper",
+    "programm": "amazon"
+  }
 }

@@ -15,7 +15,7 @@
   "lead_teaser": "Wenn du deinen Sprinter selbst ausbaust und wissen willst, wie ein autarkes Stromsetup ohne Gas aussehen kann: Dieser Beitrag fasst das Video von hinundwiederweg zusammen. Silvia und Mario zeigen, wie sie ihren Strombedarf berechnet haben, welche Komponenten von Ective sie verbaut haben, wie die Solarmodule aufs Dach kamen, wie der Schaltplan aussieht und welche Erfahrungen sie nach dem ersten Monat unterwegs gemacht haben.",
   "datum": "2026-10-13",
   "datum_text": "Oktober 2026",
-  "geaendert": "2026-10-13",
+  "geaendert": "2026-12-03",
   "thumb": "img/thumb-sprinter-camper-elektrik-schaltplan-hinundwiederweg.svg",
   "video": {
     "id": "_imA_3Aci_I",
@@ -87,7 +87,7 @@
     {
       "id": "solar-ladebooster",
       "h2": "390 W Solar auf dem Sprinter-Dach und drei Laderegler",
-      "html": "<p>Insgesamt sind vier Solarmodule verbaut: ein 170-W-Lightweight-Modul, ein 120-W-Lightweight-Modul und zwei 50-W-Module in normaler Ausführung. Die beiden 50-W-Module sind in Reihe geschaltet. Zusammen ergibt das 390 W auf dem Dach.</p>\n<p>Die drei verschiedenen Größen haben einen Grund: Obwohl es ein L2-Sprinter ist, bleibt die Dachfläche laut den Ausbauern relativ klein, sobald zwei Dachluken eingebaut sind und hinten am Heck noch eine kleine Dachterrasse entstehen soll. Die Anordnung war deshalb ein Puzzle.</p>\n<h3>So sind die Module angeschlossen</h3>\n<ul>\n<li><strong>170-W-Modul:</strong> am SBB-60-Ladebooster von Ective, der einen integrierten MPPT-Solarladeregler hat und zusätzlich während der Fahrt über die Lichtmaschine lädt.</li>\n<li><strong>2x 50 W in Reihe:</strong> am DSC-12-MPPT-Laderegler.</li>\n<li><strong>120-W-Modul:</strong> am DSC-25-MPPT-Laderegler.</li>\n</ul>\n<h3>Montage auf dem Dachträger</h3>\n<p>Die Module sitzen auf einem Dachträger von Front Runner. An jedem Modul wurden vorne und hinten Aluschienen befestigt, die dann fest mit dem Dachträger verschraubt wurden. Laut Video hält das auch bei höheren Geschwindigkeiten auf der Autobahn. Die sechs Solarkabel laufen durch eine etwas modifizierte Dachdurchführung ins Fahrzeuginnere, die Kabel für die Außenbeleuchtung separat durch wohnmobilübliche Dachdurchführungen. Damit nichts während der Fahrt flattert, sind die Kabel mit Kabelbindern an den Streben des Dachträgers befestigt.</p>"
+      "html": "<p>Insgesamt sind vier Solarmodule verbaut: ein 170-W-Lightweight-Modul, ein 120-W-Lightweight-Modul und zwei 50-W-Module in normaler Ausführung. Die beiden 50-W-Module sind in Reihe geschaltet. Zusammen ergibt das 390 W auf dem Dach.</p>\n<p>Die drei verschiedenen Größen haben einen Grund: Obwohl es ein L2-Sprinter ist, bleibt die Dachfläche laut den Ausbauern relativ klein, sobald zwei Dachluken eingebaut sind und hinten am Heck noch eine kleine Dachterrasse entstehen soll. Die Anordnung war deshalb ein Puzzle.</p>\n<h3>So sind die Module angeschlossen</h3>\n<ul>\n<li><strong>170-W-Modul:</strong> am SBB-60-Ladebooster von Ective, der einen integrierten MPPT-Solarladeregler hat und zusätzlich während der Fahrt über die Lichtmaschine lädt.</li>\n<li><strong>2x 50 W in Reihe:</strong> am DSC-12-MPPT-Laderegler.</li>\n<li><strong>120-W-Modul:</strong> am DSC-25-MPPT-Laderegler.</li>\n</ul>\n<h3>Montage auf dem Dachträger</h3>\n<p>Die Module sitzen auf einem Dachträger von Front Runner. An jedem Modul wurden vorne und hinten Aluschienen befestigt, die dann fest mit dem Dachträger verschraubt wurden. Laut Video hält das auch bei höheren Geschwindigkeiten auf der Autobahn. Die sechs Solarkabel laufen durch eine etwas modifizierte Dachdurchführung ins Fahrzeuginnere, die Kabel für die Außenbeleuchtung separat durch wohnmobilübliche Dachdurchführungen. Damit nichts während der Fahrt flattert, sind die Kabel mit Kabelbindern an den Streben des Dachträgers befestigt.</p>\n<p>Wenn du für ein einzelnes Modul oder eine Solartasche einen separaten Regler suchst, kannst du den <strong><a href=\"https://www.amazon.de/dp/B073ZJ3L13?th=1&linkCode=ll2&tag=vankompass-21&linkId=d33e6cbdfbcfbfff3e14df2726d206c2&ref_=as_li_ss_tl\" target=\"_blank\" rel=\"noopener sponsored nofollow\" data-affiliate=\"amazon\" title=\"Affiliate-Link\">Victron SmartSolar MPPT 100/30</a><sup class=\"aff\">*</sup></strong> als Vergleich heranziehen. Die Dimensionierung muss zu Modulspannung, Batteriebank und Verkabelung passen.</p>\n<p>Zum Weiterlesen: Die Grundlagen zur Dimensionierung findest du in der <a href=\"magazin-solar-solaranlage-wohnmobil-watt-berechnung.html\">Solar-Berechnung</a>; der Unterschied zwischen PWM und MPPT steht im <a href=\"magazin-solar-mppt-oder-pwm-laderegler-wohnmobil.html\">Laderegler-Vergleich</a>. Herstellerdaten gibt es bei <a href=\"https://www.victronenergy.com/\" target=\"_blank\" rel=\"noopener\">Victron Energy</a>; das Ausgangsmaterial stammt vom <a href=\"https://www.youtube.com/@hinundwiederweg\" target=\"_blank\" rel=\"noopener\">Kanal hinundwiederweg</a>.</p>"
     },
     {
       "id": "verkabelung-schaltplan",
@@ -176,5 +176,21 @@
       ]
     }
   ],
-  "transparenz": "Dieser Magazin-Beitrag fasst die Inhalte des oben eingebetteten YouTube-Videos zusammen. Das Video stammt vom Kanal hinundwiederweg, ist dort als Werbung gekennzeichnet und zeigt Komponenten von Ective; die Videobeschreibung enthält einen Rabattcode und Affiliate-Links. VanKompass hat das Setup nicht selbst geprüft. Alle Angaben basieren auf dem Video und seiner Beschreibung. Links zu Produkten können Affiliate-Links enthalten."
+  "transparenz": "Dieser Magazin-Beitrag fasst die Inhalte des oben eingebetteten YouTube-Videos zusammen. Das Video stammt vom Kanal hinundwiederweg, ist dort als Werbung gekennzeichnet und zeigt Komponenten von Ective; die Videobeschreibung enthält einen Rabattcode und Affiliate-Links. VanKompass hat das Setup nicht selbst geprüft. Alle Angaben basieren auf dem Video und seiner Beschreibung. Links zu Produkten können Affiliate-Links enthalten.",
+  "affiliate": [
+    {
+      "name": "Victron SmartSolar MPPT 100/30",
+      "url": "https://www.amazon.de/dp/B073ZJ3L13?th=1&linkCode=ll2&tag=vankompass-21&linkId=d33e6cbdfbcfbfff3e14df2726d206c2&ref_=as_li_ss_tl",
+      "programm": "amazon"
+    }
+  ],
+  "cta": {
+    "titel": "MPPT-Regler für die Camper-Solaranlage",
+    "text": "Der Victron SmartSolar MPPT 100/30 ist eine konkrete Vergleichsoption für separate Solarkreise. Prüfe vor dem Kauf die Daten deines Moduls und deiner Batterie.",
+    "url": "https://www.amazon.de/dp/B073ZJ3L13?th=1&linkCode=ll2&tag=vankompass-21&linkId=d33e6cbdfbcfbfff3e14df2726d206c2&ref_=as_li_ss_tl",
+    "button": "Victron MPPT bei Amazon ansehen",
+    "bild": "img/cta-mppt-oder-pwm-laderegler-wohnmobil.svg",
+    "bild_alt": "Themenbild: MPPT-Laderegler im Camper",
+    "programm": "amazon"
+  }
 }

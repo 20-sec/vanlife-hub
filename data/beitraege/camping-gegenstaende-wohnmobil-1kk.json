@@ -13,7 +13,7 @@
   "lead_teaser": "Du planst deine erste Tour mit Wohnmobil oder Camper und fragst dich, was wirklich mit muss? Der Kanal 1 Kasten-Küche-Bad nennt im Video zehn Gegenstände, von Kabeltrommel und Wasserkanister bis zu Warnweste und Zweitschlüssel. Dieser Beitrag fasst zusammen, was der Macher wozu empfiehlt, mit den Angaben aus dem Video.",
   "datum": "2026-10-11",
   "datum_text": "Oktober 2026",
-  "geaendert": "2026-12-02",
+  "geaendert": "2026-12-03",
   "thumb": "img/thumb-camping-gegenstaende-wohnmobil-1kk.svg",
   "video": {
     "id": "QQg3wiX99jc",
@@ -40,7 +40,7 @@
     {
       "id": "gegenstaende",
       "h2": "Die zehn Gegenstände im Überblick",
-      "html": "<ul>\n<li><strong>Kompakter Grill:</strong> ein handelsüblicher Grill, im Video etwa mit Holzkohle, kein E-Grill und kein Gasgrill. Laut Video lässt sich damit auch ein kleines Lagerfeuer machen, wenn es erlaubt ist.</li>\n<li><strong>Stromkabel oder Kabeltrommel</strong> mit ein paar Adaptern.</li>\n<li><strong>Wasserkanister</strong>, im Video als faltbare Variante, die wenig Platz wegnimmt.</li>\n<li><strong>Werkzeugkiste</strong> mit Schraubendreher, Multitool, Panzertape, Kabelbindern und ein paar Schrauben.</li>\n<li><strong>Warndreieck, Warnweste und Erste-Hilfe-Kasten.</strong></li>\n<li><strong>Sitzgruppe</strong> mit Stühlen und Tisch.</li>\n<li><strong>Mückenschutz:</strong> Kerzen, Sprays und Moskitonetze, am besten zusammen.</li>\n<li><strong>Powerstation</strong> mit Solarpanel zum Laden elektronischer Kleingeräte unterwegs.</li>\n<li><strong>Auffahrkeile und Wasserwaage</strong> zum geraden Ausrichten am Stellplatz.</li>\n<li><strong>Zweitschlüssel</strong> in der Reisehandtasche.</li>\n</ul>"
+      "html": "<ul>\n<li><strong>Kompakter Grill:</strong> ein handelsüblicher Grill, im Video etwa mit Holzkohle, kein E-Grill und kein Gasgrill. Laut Video lässt sich damit auch ein kleines Lagerfeuer machen, wenn es erlaubt ist.</li>\n<li><strong>Stromkabel oder Kabeltrommel</strong> mit ein paar Adaptern.</li>\n<li><strong>Wasserkanister</strong>, im Video als faltbare Variante, die wenig Platz wegnimmt.</li>\n<li><strong>Werkzeugkiste</strong> mit Schraubendreher, Multitool, Panzertape, Kabelbindern und ein paar Schrauben.</li>\n<li><strong>Warndreieck, Warnweste und Erste-Hilfe-Kasten.</strong></li>\n<li><strong>Sitzgruppe</strong> mit Stühlen und Tisch.</li>\n<li><strong>Mückenschutz:</strong> Kerzen, Sprays und Moskitonetze, am besten zusammen.</li>\n<li><strong>Powerstation</strong> mit Solarpanel zum Laden elektronischer Kleingeräte unterwegs.</li>\n<li><strong>Auffahrkeile und Wasserwaage</strong> zum geraden Ausrichten am Stellplatz.</li>\n<li><strong>Zweitschlüssel</strong> in der Reisehandtasche.</li>\n</ul>\n<p>Für das Laden kleiner Geräte unterwegs kann eine Powerstation mit Solarpanel sinnvoll sein. Als konkrete Vergleichsoption findest du die <strong><a href=\"https://www.amazon.de/dp/B0GRHP57JJ?th=1&linkCode=ll2&tag=vankompass-21&linkId=e14fe2fead29ecd96b79074a8203204e&ref_=as_li_ss_tl\" target=\"_blank\" rel=\"noopener sponsored nofollow\" data-affiliate=\"amazon\" title=\"Affiliate-Link\">AFERIY P180 PRO Powerstation</a><sup class=\"aff\">*</sup></strong>; prüfe Kapazität, Ausgänge und Gewicht gegen deine Packliste.</p>\n<p>Zum Weiterlesen: Eine ausführlichere Grundausstattung findest du in der <a href=\"magazin-stauraum-grundausstattung-wohnmobil-fan4van.html\">Packliste fürs Wohnmobil</a>; die Energieplanung steht in der <a href=\"magazin-solar-solaranlage-wohnmobil-watt-berechnung.html\">Solar-Berechnung</a>. Produktdaten zur Powerstation liefert <a href=\"https://www.aferiy.com/\" target=\"_blank\" rel=\"noopener\">AFERIY</a>; die Ideen stammen aus dem <a href=\"https://www.youtube.com/@1kasten-k%C3%BCche-bad\" target=\"_blank\" rel=\"noopener\">Kanal 1 Kasten Küche Bad</a>.</p>"
     },
     {
       "id": "strom-wasser",
@@ -123,5 +123,21 @@
       ]
     }
   ],
-  "transparenz": "Dieser Magazin-Beitrag fasst die Inhalte des oben eingebetteten YouTube-Videos zusammen. Das Video stammt vom Kanal 1 Kasten-Küche-Bad und ist nicht als bezahlte Werbung gekennzeichnet. Die Videobeschreibung enthält Affiliate-Links, unter anderem zu Amazon, Hofats und Check24. Laut Beschreibung erhält der Kanal dafür eine kleine Provision. VanKompass hat die Gegenstände nicht selbst getestet. Alle Angaben basieren auf dem Video und seiner Beschreibung."
+  "transparenz": "Dieser Magazin-Beitrag fasst die Inhalte des oben eingebetteten YouTube-Videos zusammen. Das Video stammt vom Kanal 1 Kasten-Küche-Bad und ist nicht als bezahlte Werbung gekennzeichnet. Die Videobeschreibung enthält Affiliate-Links, unter anderem zu Amazon, Hofats und Check24. Laut Beschreibung erhält der Kanal dafür eine kleine Provision. VanKompass hat die Gegenstände nicht selbst getestet. Alle Angaben basieren auf dem Video und seiner Beschreibung.",
+  "affiliate": [
+    {
+      "name": "AFERIY P180 PRO Powerstation",
+      "url": "https://www.amazon.de/dp/B0GRHP57JJ?th=1&linkCode=ll2&tag=vankompass-21&linkId=e14fe2fead29ecd96b79074a8203204e&ref_=as_li_ss_tl",
+      "programm": "amazon"
+    }
+  ],
+  "cta": {
+    "titel": "Powerstation für die Camper-Packliste",
+    "text": "Eine Powerstation ergänzt die Grundausstattung, wenn du Kleingeräte unabhängig vom Landstrom laden möchtest. Prüfe vor dem Kauf Gewicht, Ausgänge und Ladeweg.",
+    "url": "https://www.amazon.de/dp/B0GRHP57JJ?th=1&linkCode=ll2&tag=vankompass-21&linkId=e14fe2fead29ecd96b79074a8203204e&ref_=as_li_ss_tl",
+    "button": "AFERIY P180 PRO bei Amazon ansehen",
+    "bild": "img/produkt-aferiy-p180-pro.svg",
+    "bild_alt": "Themenbild: Powerstation in der Camper-Grundausstattung",
+    "programm": "amazon"
+  }
 }

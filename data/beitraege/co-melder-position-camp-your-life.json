@@ -13,7 +13,7 @@
   "lead_teaser": "Rauchmelder und CO-Melder sollten laut dem Tester in jedem Camper verbaut sein, aber nicht überall hin. Dieser Beitrag zeigt, wo die Melder laut Tester hängen sollten, wie weit sie vom Herd entfernt sein sollten und warum ein CO-Melder an der Decke laut dem Tester im Ernstfall zu spät warnt. Alle Angaben stammen aus dem Video von Camp your life.",
   "datum": "2026-10-11",
   "datum_text": "Oktober 2026",
-  "geaendert": "2026-12-02",
+  "geaendert": "2026-12-03",
   "thumb": "img/thumb-co-melder-position-camp-your-life.svg",
   "video": {
     "id": "ZyAxI_JRL0w",
@@ -77,7 +77,7 @@
     {
       "id": "praxis-camper",
       "h2": "Praxis: Melder im Wohnwagen und Vorzelt",
-      "html": "<p>Der Tester hat nach eigenen Angaben CO-Melder im Wohnwagen und im Vorzelt. Im Video zeigt er einen seiner CO-Melder und kündigt an, Geräte, von denen er überzeugt ist, in der Videobeschreibung zu verlinken. Dort stehen ein Link zu einem CO-Melder und einer zu einem Rauchmelder.</p>\n<div class=\"praxis\">\n<h4>Tipp aus dem Video</h4>\n<p>Den CO-Melder laut Tester nicht oben an der Decke montieren, sondern in Hüfthöhe oder Schlafhöhe und rund 2 Meter vom Herd entfernt. Die Batterieanzeige am Gerät beachten und mit dem Testknopf prüfen, ob der Melder noch funktioniert. Den Test-Alarm selbst hat der Tester im Video nicht ausgelöst, weil er sehr laut ist.</p>\n</div>"
+      "html": "<p>Der Tester hat nach eigenen Angaben CO-Melder im Wohnwagen und im Vorzelt. Im Video zeigt er einen seiner CO-Melder und kündigt an, Geräte, von denen er überzeugt ist, in der Videobeschreibung zu verlinken. Dort stehen ein Link zu einem CO-Melder und einer zu einem Rauchmelder.</p>\n<div class=\"praxis\">\n<h4>Tipp aus dem Video</h4>\n<p>Den CO-Melder laut Tester nicht oben an der Decke montieren, sondern in Hüfthöhe oder Schlafhöhe und rund 2 Meter vom Herd entfernt. Die Batterieanzeige am Gerät beachten und mit dem Testknopf prüfen, ob der Melder noch funktioniert. Den Test-Alarm selbst hat der Tester im Video nicht ausgelöst, weil er sehr laut ist.</p>\n</div>\n<p>Wenn du einen CO-Melder für den Camper vergleichen möchtest, findest du hier den <strong><a href=\"https://www.amazon.de/dp/B084DPF3G6?tag=vankompass-21\" target=\"_blank\" rel=\"noopener sponsored nofollow\" data-affiliate=\"amazon\" title=\"Affiliate-Link\">ABUS COWM510 CO-Melder</a><sup class=\"aff\">*</sup></strong> als konkrete Option mit Testknopf und ausgewiesenem 10-Jahres-Sensor.</p>\n<p>Zum Weiterlesen: Wie eine Dieselheizung im Camper eingebaut wird, zeigt der <a href=\"magazin-heizung-lf-bros-standheizung-einbau-travanture.html\">Einbau der LF Bros</a>. Für Pflege und Geruch rund um die Toilette hilft der <a href=\"magazin-sanitaer-campingtoilette-stinkt-was-hilft.html\">Sanitär-Ratgeber</a>. Die <a href=\"https://www.abus.com/ger/\" target=\"_blank\" rel=\"noopener\">ABUS-Produktinformationen</a> und der <a href=\"https://www.youtube.com/@campyourlife\" target=\"_blank\" rel=\"noopener\">Videokanal Camp your life</a> sind die passenden Ausgangspunkte für die Prüfung von Gerät und Montage.</p>"
     },
     {
       "id": "fazit-video",
@@ -136,5 +136,21 @@
       ]
     }
   ],
-  "transparenz": "Dieser Magazin-Beitrag fasst die Inhalte des oben eingebetteten YouTube-Videos zusammen. Das Video stammt vom Kanal Camp your life und ist dort als Werbevideo gekennzeichnet. VanKompass hat die Melder nicht selbst getestet. Alle Angaben basieren auf dem Video und seiner Beschreibung. Die Videobeschreibung enthält Partnerlinks."
+  "transparenz": "Dieser Magazin-Beitrag fasst die Inhalte des oben eingebetteten YouTube-Videos zusammen. Das Video stammt vom Kanal Camp your life und ist dort als Werbevideo gekennzeichnet. VanKompass hat die Melder nicht selbst getestet. Alle Angaben basieren auf dem Video und seiner Beschreibung. Die Videobeschreibung enthält Partnerlinks. Dieser Beitrag enthält mit Sternchen gekennzeichnete Affiliate-Links.",
+  "affiliate": [
+    {
+      "name": "ABUS COWM510 CO-Melder",
+      "url": "https://www.amazon.de/dp/B084DPF3G6?tag=vankompass-21",
+      "programm": "amazon"
+    }
+  ],
+  "cta": {
+    "titel": "CO-Melder für den Camper vergleichen",
+    "text": "Der ABUS COWM510 ist eine konkrete Option, wenn du einen CO-Melder mit Testknopf für deinen Camper suchst. Prüfe vor dem Kauf die aktuelle Produktbeschreibung und Montagehinweise.",
+    "url": "https://www.amazon.de/dp/B084DPF3G6?tag=vankompass-21",
+    "button": "ABUS CO-Melder bei Amazon ansehen",
+    "bild": "img/cta-co-melder-position-camp-your-life.svg",
+    "bild_alt": "Themenbild: CO-Melder im Camper",
+    "programm": "amazon"
+  }
 }

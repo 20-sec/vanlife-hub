@@ -13,7 +13,7 @@
   "lead_teaser": "Wenn du wissen willst, welcher LTE und 5G Router im Wohnmobil wirklich Empfang bringt, bekommst du hier die Antwort aus dem Feldtest von camperhelp: Fritzbox 6850 5G, Fritzbox 6860 5G, Netgear Nighthawk M3 und Teltonika RUTX50 im Kastenwagen und im GFK-Wohnmobil, rund 1,5 km vom Funkmast entfernt. Dazu Stromversorgung per USB-C und Power over Ethernet, Antennenanschlüsse, Stärken, Schwächen und die zwei Testsieger der beiden Camper.",
   "datum": "2026-10-13",
   "datum_text": "Oktober 2026",
-  "geaendert": "2026-12-02",
+  "geaendert": "2026-12-03",
   "thumb": "img/thumb-lte-5g-router-wohnmobil-vergleich-fritzbox-netgear-teltonika-camperhelp.svg",
   "video": {
     "id": "k0UC5Vw3Ibs",
@@ -105,7 +105,7 @@
     {
       "id": "fazit-video",
       "h2": "Fazit aus dem Video",
-      "html": "<div class=\"fazit\">\n<h2 style=\"font-size:22px;\">Einschätzung der Tester</h2>\n<p>Die beiden Tester haben ihr Fazit laut eigener Aussage nicht abgesprochen und kommen trotzdem zu zwei klaren Siegern. Der <strong>Netgear Nighthawk M3</strong> ist für beide der Router für fast alle: kompakt, mit Akku zum Mitnehmen in den Rucksack, ohne Akku im Dauerbetrieb, und ganz ohne externe Antenne. Flo schätzt, dass 95 bis 98 Prozent der Camper mit dem Gerät zufrieden sein werden. Nicht einmal die kleinen Saugnapf-Antennen von Netgear empfiehlt Flo, die könne man sich schenken.</p>\n<p>Der <strong>Teltonika RUTX50</strong> ist das Profigerät für alle, die mehr brauchen und wissen, worauf sie achten: Industrie-Router, Dual-SIM, WiFi-Offloading, Captive Portals und als einziger voll kompatibel mit einer 4x4-MIMO-Dachantenne. Für Flo persönlich reicht der Nighthawk nicht, er wählt den RUTX50.</p>\n<p>Die <strong>Fritzbox 6850 5G</strong> bleibt der grundsolide Klassiker mit dem Manko der nur zwei Antennenanschlüsse. Die <strong>Fritzbox 6860 5G</strong> enttäuschte beide beim Empfang und landet auf dem letzten Platz, trotz der praktischen PoE-Versorgung und des Spritzwasserschutzes.</p>\n<p style=\"margin-bottom:0;\">Laut Video und Videobeschreibung gibt es keine bezahlte Werbung, kein Sponsoring und keine bezahlten Tests. Die Produktlinks in der Beschreibung führen zu Amazon.</p>\n</div>"
+      "html": "<div class=\"fazit\">\n<h2 style=\"font-size:22px;\">Einschätzung der Tester</h2>\n<p>Die beiden Tester haben ihr Fazit laut eigener Aussage nicht abgesprochen und kommen trotzdem zu zwei klaren Siegern. Der <strong>Netgear Nighthawk M3</strong> ist für beide der Router für fast alle: kompakt, mit Akku zum Mitnehmen in den Rucksack, ohne Akku im Dauerbetrieb, und ganz ohne externe Antenne. Flo schätzt, dass 95 bis 98 Prozent der Camper mit dem Gerät zufrieden sein werden. Nicht einmal die kleinen Saugnapf-Antennen von Netgear empfiehlt Flo, die könne man sich schenken.</p>\n<p>Der <strong>Teltonika RUTX50</strong> ist das Profigerät für alle, die mehr brauchen und wissen, worauf sie achten: Industrie-Router, Dual-SIM, WiFi-Offloading, Captive Portals und als einziger voll kompatibel mit einer 4x4-MIMO-Dachantenne. Für Flo persönlich reicht der Nighthawk nicht, er wählt den RUTX50.</p>\n<p>Die <strong>Fritzbox 6850 5G</strong> bleibt der grundsolide Klassiker mit dem Manko der nur zwei Antennenanschlüsse. Die <strong>Fritzbox 6860 5G</strong> enttäuschte beide beim Empfang und landet auf dem letzten Platz, trotz der praktischen PoE-Versorgung und des Spritzwasserschutzes.</p>\n<p style=\"margin-bottom:0;\">Laut Video und Videobeschreibung gibt es keine bezahlte Werbung, kein Sponsoring und keine bezahlten Tests. Die Produktlinks in der Beschreibung führen zu Amazon.</p>\n</div>\n<p>Wenn du zusätzlich zu den vier getesteten Geräten eine kompakte Alternative mit SIM-Karte vergleichen willst, ist der <strong><a href=\"https://www.amazon.de/dp/B0DBVYKZT8?tag=vankompass-21\" target=\"_blank\" rel=\"noopener sponsored nofollow\" data-affiliate=\"amazon\" title=\"Affiliate-Link\">TP-Link Archer NX200 5G-Router</a><sup class=\"aff\">*</sup></strong> ein passender Startpunkt. Entscheidend bleiben Netzabdeckung, Antennenbedarf und die Stromversorgung in deinem Fahrzeug.</p>\n<p>Zum Weiterlesen: Wie du den Strombedarf im Camper berechnest, steht in der <a href=\"magazin-solar-solaranlage-wohnmobil-watt-berechnung.html\">Solar-Berechnung</a>; die Alternative über Satellit erklärt der <a href=\"magazin-internet-starlink-mini-wohnmobil-test-fan4van.html\">Starlink-Mini-Test</a>. Für die Produktdaten helfen die <a href=\"https://www.tp-link.com/de/home-networking/5g-4g-router/\" target=\"_blank\" rel=\"noopener\">TP-Link-Übersicht</a> und der <a href=\"https://www.youtube.com/@camperhelp\" target=\"_blank\" rel=\"noopener\">camperhelp-Kanal</a>.</p>"
     }
   ],
   "faq_thema": "zu LTE und 5G Routern im Wohnmobil",
@@ -175,5 +175,21 @@
       ]
     }
   ],
-  "transparenz": "Dieser Magazin-Beitrag fasst die Inhalte des oben eingebetteten YouTube-Videos zusammen. Das Video stammt vom Kanal camperhelp, der auch den Blog camper.help betreibt, und ist laut Videobeschreibung ohne bezahlte Werbung, Sponsoring oder bezahlte Tests entstanden. VanKompass hat die Router nicht selbst getestet. Alle Angaben basieren auf dem Video und der Videobeschreibung. Die Produktlinks in der Videobeschreibung führen zu Amazon. Links zu Produkten auf VanKompass können Affiliate-Links enthalten."
+  "transparenz": "Dieser Magazin-Beitrag fasst die Inhalte des oben eingebetteten YouTube-Videos zusammen. Das Video stammt vom Kanal camperhelp, der auch den Blog camper.help betreibt, und ist laut Videobeschreibung ohne bezahlte Werbung, Sponsoring oder bezahlte Tests entstanden. VanKompass hat die Router nicht selbst getestet. Alle Angaben basieren auf dem Video und der Videobeschreibung. Die Produktlinks in der Videobeschreibung führen zu Amazon. Links zu Produkten auf VanKompass können Affiliate-Links enthalten.",
+  "affiliate": [
+    {
+      "name": "TP-Link Archer NX200 5G-Router",
+      "url": "https://www.amazon.de/dp/B0DBVYKZT8?tag=vankompass-21",
+      "programm": "amazon"
+    }
+  ],
+  "cta": {
+    "titel": "5G-Router für den Camper vergleichen",
+    "text": "Der TP-Link Archer NX200 ergänzt den Vergleich als kompakte SIM-Router-Option. Prüfe vor dem Kauf Anschlüsse, Tarif und die passende Versorgung mit 12 Volt.",
+    "url": "https://www.amazon.de/dp/B0DBVYKZT8?tag=vankompass-21",
+    "button": "TP-Link Archer NX200 bei Amazon ansehen",
+    "bild": "img/cta-lte-5g-router-wohnmobil.svg",
+    "bild_alt": "Themenbild: LTE- und 5G-Router im Wohnmobil",
+    "programm": "amazon"
+  }
 }
