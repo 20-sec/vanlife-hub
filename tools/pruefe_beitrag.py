@@ -143,7 +143,8 @@ def main(slug):
         if v and 'youtube-nocookie.com/embed/' + v["id"] not in h: errs.append("Video-Embed fehlt")
         if not v and "youtube" in h.lower(): errs.append("Video-Bezug im HTML eines Beitrags ohne Video")
         if "affiliate" in a:
-            if 'class="werbehinweis"' not in h: errs.append("Werbehinweis oben fehlt im HTML")
+            if 'class="werbehinweis"' in h: errs.append("Überflüssiger Werbehinweis oben im HTML")
+            if '<span class="star">*</span> Einige Links' not in h.partition("<footer")[2]: errs.append("Affiliate-Hinweis in der Fußzeile fehlt")
             if 'class="cta-box"' not in h: errs.append("Empfehlung am Ende fehlt im HTML")
             if "Als Amazon-Partner" not in h: errs.append("Amazon-Pflichtsatz fehlt im HTML")
     else:

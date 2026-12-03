@@ -167,9 +167,7 @@ article.beitrag .specs-note { font-size: 13.5px; color: var(--muted); }
 .magazin-nav a { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 10px 16px; text-decoration: none; color: var(--petrol); font-weight: 600; font-size: 14.5px; }
 .magazin-nav a:hover { border-color: var(--amber); background: var(--sand-2); }
 
-/* Affiliate im Magazin-Beitrag: Hinweis oben, Empfehlung am Ende (seit 2026-11-25) */
-article.beitrag .werbehinweis { background: #fff; border: 1px dashed var(--line); border-radius: 10px; padding: 9px 14px; font-size: 13.5px; color: var(--muted); margin: 14px 0 0; }
-article.beitrag .werbehinweis strong { color: var(--ink); }
+/* Affiliate im Magazin-Beitrag: Empfehlung am Ende (seit 2026-11-25) */
 article.beitrag sup.aff { color: var(--muted); font-weight: 600; }
 article.beitrag ul.quellen { font-size: 14.5px; color: var(--muted); }
 .cta-box { display: grid; grid-template-columns: minmax(0, 280px) 1fr; gap: 22px; align-items: center; background: #fff; border: 1.5px solid var(--line); border-radius: var(--radius); padding: 20px; margin: 30px 0; }
