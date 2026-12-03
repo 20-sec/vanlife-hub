@@ -13,7 +13,7 @@
   "lead_teaser": "Wenn du morgens im Wohnmobil nasse Fensterrahmen und beschlagene Scheiben vorfindest, obwohl niemand gekocht oder geduscht hat: Dieser Beitrag fasst das Video von Inside Camper zusammen. Es erklärt, warum die Atemluft von zwei Schläfern reicht, wie der Taupunkt funktioniert, warum Aluminiumrahmen zuerst nass werden, weshalb Silikon und abgeklebte Lüftungen den Schaden vergrößern und wie Querlüftung und Thermomatten den Innenraum trocken halten.",
   "datum": "2026-10-13",
   "datum_text": "Oktober 2026",
-  "geaendert": "2026-12-02",
+  "geaendert": "2026-12-03",
   "thumb": "img/thumb-kondenswasser-wohnmobil-nachts-vermeiden-inside-camper.svg",
   "video": {
     "id": "lVrwEbhGX8w",
@@ -30,7 +30,7 @@
     "aufrufe": "6.848",
     "werbung": null
   },
-  "answer": "Kondenswasser im Wohnmobil entsteht laut dem Video von Inside Camper durch die <strong>Atemfeuchte der Schläfer</strong>, nicht durch ein Leck. Warme Luft bei 20 Grad nimmt bis zu <strong>17,3 g Wasser pro Kubikmeter</strong> auf, an Scheiben bei 0 Grad nur noch 4,8 g. Der Rest kondensiert zuerst am Aluminiumrahmen. Was hilft: Lüftungen offen lassen, Querlüftung mit Fenster und Dachluke, Thermomatten an den Fenstern, kein Silikon am Rahmen.",
+  "answer": "Kondenswasser im Wohnmobil entsteht laut dem Video von Inside Camper durch die Atemfeuchte der Schläfer , nicht durch ein Leck. Warme Luft bei 20 Grad nimmt bis zu 17,3 g Wasser pro Kubikmeter auf, an Scheiben bei 0 Grad nur noch 4,8 g.",
   "sections": [
     {
       "id": "ueberblick",

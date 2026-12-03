@@ -30,7 +30,7 @@
     "aufrufe": "348.989",
     "werbung": null
   },
-  "answer": "Wie groß die Solaranlage sein muss, hängt vom Tagesverbrauch ab. Im Video rechnen die Tester <strong>75 Ah pro Tag</strong> bei 12 Volt um auf <strong>900 Wh</strong>. Teilt man das durch <strong>4,3 Sonnenstunden</strong> und rechnet rund 30 Prozent Verluste ein, ergeben sich etwa <strong>272 Wp</strong>. Die Tester legen aufgerundet <strong>300 Wp</strong> aus. Die Batterie sollte für drei Tage ohne Sonne reichen.",
+  "answer": "Wie groß die Solaranlage sein muss, hängt vom Tagesverbrauch ab. Im Video rechnen die Tester 75 Ah pro Tag bei 12 Volt um auf 900 Wh . Teilt man das durch 4,3 Sonnenstunden und rechnet rund 30 Prozent Verluste ein, ergeben sich etwa 272 Wp .",
   "sections": [
     {
       "id": "ueberblick",

@@ -13,7 +13,7 @@
   "lead_teaser": "Wenn du dein Wohnmobil für den Winter abstellst und dich fragst, ob das geöffnete Ablassventil wirklich reicht: Dieser Beitrag fasst das Video von Inside Camper zusammen. Es erklärt, warum gefrierendes Wasser bis zu 2700 bar Druck entwickelt, warum das Truma FrostControl nur den Boiler schützt und in welcher Reihenfolge du Mischbatterien, Bodenabläufe, Pumpe, Außendusche, Toilette und Grauwasser entleerst. Dazu Reifen, Batterien, Stellplatz und die Ausblasprobe am Ende.",
   "datum": "2026-10-13",
   "datum_text": "Oktober 2026",
-  "geaendert": "2026-12-02",
+  "geaendert": "2026-12-03",
   "thumb": "img/thumb-wohnmobil-einwintern-wasser-ablassen-inside-camper.svg",
   "video": {
     "id": "L8Of-ShOsSY",
@@ -30,7 +30,7 @@
     "aufrufe": "55.217",
     "werbung": null
   },
-  "answer": "Beim Wohnmobil einwintern reicht laut dem Video von Inside Camper ein offenes Ablassventil nicht. Gefrierendes Wasser dehnt sich um <strong>rund 9 Prozent</strong> aus und erzeugt <strong>bis zu 2700 bar</strong>. Die Checkliste: alle Mischbatterien in Mittelstellung öffnen, Bodenabläufe von Tank und Boiler öffnen, Druckpumpe <strong>10 bis 15 Sekunden</strong> trocken laufen lassen, Außendusche und Toilettenspülung entleeren, Grauwasserventil offen lassen, zum Schluss die Ausblasprobe.",
+  "answer": "Beim Wohnmobil einwintern reicht laut dem Video von Inside Camper ein offenes Ablassventil nicht. Gefrierendes Wasser dehnt sich um rund 9 Prozent aus und erzeugt bis zu 2700 bar . Die Checkliste: alle Mischbatterien in Mittelstellung öffnen, Bodenabläufe von Tank und Boiler öffnen, Druckpumpe 10 bis 15 Sekunden trocken laufen lassen, Außendusche und Toilettenspülung entleeren, Grauwasserventil offen lassen, zum Schluss.",
   "sections": [
     {
       "id": "ueberblick",

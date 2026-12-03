@@ -13,7 +13,7 @@
   "lead_teaser": "Wenn du überlegst, die AGM-Batterie in deinem Wohnmobil gegen einen LiFePO4-Akku zu tauschen, und wissen willst, worauf es dabei ankommt: Dieser Beitrag fasst das Video von Mr. Togi zusammen. Er stellt AGM und LiFePO4 gegenüber, erklärt, warum Solarladeregler, Landstromladegerät und Trennrelais oder Ladebooster zum neuen Akku passen müssen, nennt grobe Kosten und sagt, für wen sich der Umbau lohnt und für wen nicht.",
   "datum": "2026-10-13",
   "datum_text": "Oktober 2026",
-  "geaendert": "2026-10-13",
+  "geaendert": "2026-12-03",
   "thumb": "img/thumb-lifepo4-umbau-fehler-agm-tauschen-mr-togi.svg",
   "video": {
     "id": "BtZKOQ62-uY",
@@ -30,7 +30,7 @@
     "aufrufe": "143.346",
     "werbung": "Das Video ist als Werbevideo gekennzeichnet. Der Tester stellt darin die LiFePO4-Akkus von Wattstunde vor, die er selbst nutzt. Die Videobeschreibung enthält Affiliate-Links und Rabattcodes."
   },
-  "answer": "Laut Mr. Togi lässt sich fast jedes Wohnmobil von AGM auf LiFePO4 umrüsten. Ein <strong>LiFePO4-Akku wiegt bei 100 Ah 15 kg statt 30 kg</strong>, liefert <strong>95 bis 100 Prozent nutzbare Kapazität statt 50 bis 60 Prozent</strong> und hält 2000 bis über 5000 Ladezyklen. Drei Geräte müssen passen: Solarladeregler, Landstromladegerät und Ladebooster. Ein Trennrelais muss raus. Kosten: Akku plus 50 bis 100 Euro Einbau, bei alten Fahrzeugen bis 3000 Euro.",
+  "answer": "Laut Mr. Togi lässt sich fast jedes Wohnmobil von AGM auf LiFePO4 umrüsten. Ein LiFePO4-Akku wiegt bei 100 Ah 15 kg statt 30 kg , liefert 95 bis 100 Prozent nutzbare Kapazität statt 50 bis 60 Prozent und hält 2000 bis über 5000 Ladezyklen.",
   "sections": [
     {
       "id": "ueberblick",
