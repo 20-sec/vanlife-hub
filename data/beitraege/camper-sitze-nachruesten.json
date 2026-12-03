@@ -17,7 +17,7 @@
   "thumb": "img/thumb-camper-sitze-nachruesten.svg",
   "answer": "Zusätzliche Fahrplätze kannst du nachrüsten, wenn Sitzsystem, Verankerung und Fahrzeug zusammenpassen und der Umbau für dein Fahrzeug zulässig ist. Prüfe zuerst Feld S.1 im Fahrzeugschein. Kläre vor dem Kauf mit Fachbetrieb und Prüfstelle die Nachweise, die verbleibende Zuladung und den Weg zur Eintragung. Eine Drehkonsole allein schafft keinen weiteren Mitfahrplatz.",
   "faq_thema": "zur Sitznachrüstung",
-  "transparenz": "Die Redaktion hat deutsche Vorschriften, Informationen von TÜV NORD und ADAC sowie Herstellerunterlagen ausgewertet. Wir haben keinen Sitz selbst eingebaut oder getestet. Dieser Ratgeber enthält keine Affiliate-Links.",
+  "transparenz": "Die Redaktion hat deutsche Vorschriften, Informationen von TÜV NORD und ADAC sowie Herstellerunterlagen ausgewertet. Wir haben keinen Sitz selbst eingebaut oder getestet. Dieser Ratgeber enthält Affiliate-Links.",
   "sections": [
     {
       "id": "fahrplatz",
@@ -37,7 +37,7 @@
     {
       "id": "gewicht",
       "h2": "Wie rechnest du aus, ob noch Zuladung bleibt?",
-      "html": "<p>Ein freier Quadratmeter sagt wenig über die Gewichtsreserve. Nimm das tatsächliche Gewicht des reisefertig gepackten Campers als Ausgangspunkt und notiere, wer und was beim Wiegen schon an Bord war. Vergleiche es mit der im Zulassungsstaat zulässigen Gesamtmasse unter F.2. Für den Umbau brauchst du den Gewichtszuwachs des kompletten Systems. Wenn Teile entfallen, rechne sie nur gegen, wenn ihr Gewicht bekannt ist. Frage den Anbieter deshalb nach der Masse von Bank, Schienen und Befestigung zusammen.</p><p>Ein frei gewähltes Rechenbeispiel: Der Camper darf 3.500 kg wiegen und bringt beladen mit der bisherigen Besatzung 3.260 kg auf die Waage. Das ergibt 240 kg Reserve. Veranschlagst du für den Umbau beispielhaft 65 kg zusätzlich und für einen weiteren Mitfahrer mit Gepäck 95 kg, bleiben 80 kg. Die angenommenen Gewichte sind keine Herstellerwerte. Ersetze sie durch deine Daten und zähle Personen oder Gepäck, die bereits mitgewogen wurden, kein zweites Mal. Prüfe auch die einzelnen Achsen gegen die zulässigen Achslasten im Fahrzeugschein. Aus den 80 kg Gesamtrest folgt noch keine Aussage darüber, wie viel Gewicht die Hinterachse aufnehmen darf.</p>"
+      "html": "<p>Ein freier Quadratmeter sagt wenig über die Gewichtsreserve. Nimm das tatsächliche Gewicht des reisefertig gepackten Campers als Ausgangspunkt und notiere, wer und was beim Wiegen schon an Bord war. Vergleiche es mit der im Zulassungsstaat zulässigen Gesamtmasse unter F.2. Für den Umbau brauchst du den Gewichtszuwachs des kompletten Systems. Wenn Teile entfallen, rechne sie nur gegen, wenn ihr Gewicht bekannt ist. Frage den Anbieter deshalb nach der Masse von Bank, Schienen und Befestigung zusammen.</p><p>Ein frei gewähltes Rechenbeispiel: Der Camper darf 3.500 kg wiegen und bringt beladen mit der bisherigen Besatzung 3.260 kg auf die Waage. Das ergibt 240 kg Reserve. Veranschlagst du für den Umbau beispielhaft 65 kg zusätzlich und für einen weiteren Mitfahrer mit Gepäck 95 kg, bleiben 80 kg. Die angenommenen Gewichte sind keine Herstellerwerte. Ersetze sie durch deine Daten und zähle Personen oder Gepäck, die bereits mitgewogen wurden, kein zweites Mal. Prüfe auch die einzelnen Achsen gegen die zulässigen Achslasten im Fahrzeugschein. Aus den 80 kg Gesamtrest folgt noch keine Aussage darüber, wie viel Gewicht die Hinterachse aufnehmen darf.</p><p>Wenn du deinen Camper nach dem Umbau selbst radweise wiegen möchtest, prüfe zuerst die Messgrenze. Die gelbe <a href=\"https://www.amazon.de/dp/B00LW57Y92/ref=nosim?tag=vankompass-21\" target=\"_blank\" rel=\"noopener sponsored nofollow\" data-affiliate=\"amazon\" title=\"Affiliate-Link\">Reich Caravan Weight Control</a><sup class=\"aff\">*</sup> ist laut Hersteller für höchstens 1.000 kg pro Rad ausgelegt.</p>"
     },
     {
       "id": "familie",
@@ -110,6 +110,27 @@
     {
       "name": "Reimo: Ausbaukatalog, Variotech 3000 Größe 14",
       "url": "https://www.reimo.com/media/reimo-com/media/pdf/e1/6e/24/Ausbau_2024_Web.pdf#page=65"
+    },
+    {
+      "name": "Reich: Caravan Weight Control (Gelb), technische Daten",
+      "url": "https://reich-easydriver.com/produkte/detail/caravan-weight-control-gelb/",
+      "stand": "Dezember 2026"
     }
-  ]
+  ],
+  "affiliate": [
+    {
+      "name": "Reich Caravan Weight Control (gelb)",
+      "url": "https://www.amazon.de/dp/B00LW57Y92/ref=nosim?tag=vankompass-21",
+      "programm": "amazon"
+    }
+  ],
+  "cta": {
+    "titel": "Radlast nach dem Umbau prüfen",
+    "text": "Wenn jedes Rad deines reisefertigen Campers höchstens 1.000 kg auf die Waage bringt, kannst du mit der gelben Reich-Waage die Last an den einzelnen Rädern vergleichen.",
+    "url": "https://www.amazon.de/dp/B00LW57Y92/ref=nosim?tag=vankompass-21",
+    "button": "Gelbe Radlastwaage bei Amazon ansehen",
+    "bild": "img/cta-radlast-sitzumbau.svg",
+    "bild_alt": "Themenbild zur Radlastmessung nach dem Sitzumbau",
+    "programm": "amazon"
+  }
 }
